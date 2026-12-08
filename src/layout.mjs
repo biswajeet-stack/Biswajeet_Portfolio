@@ -4,7 +4,7 @@ export const SITE = {
   email: 'biswajeetkumarp@gmail.com',
   linkedin: 'https://www.linkedin.com/in/biswajeet-marketing',
   github: 'https://github.com/biswajeet-stack',
-  resume: 'https://drive.google.com/file/d/1xkI-SJkHXlzLqY5tJENBqVXJEDP6NQYG/view?usp=sharing',
+  resume: 'https://drive.google.com/file/d/1vGUFgclKd_1VVwkWAkfeMkRaVPb0NyaU/view?usp=sharing',
   ga: 'G-B5ERB8DNP6',
 };
 
