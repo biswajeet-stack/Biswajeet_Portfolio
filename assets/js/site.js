@@ -242,7 +242,7 @@
         btns.forEach(x => x.setAttribute('aria-pressed', x === b));
         const show = i => c === 'all' || i.dataset.cat.split(' ').includes(c);
         const run = () => items.forEach(i => { i.hidden = !show(i); });
-        if (document.startViewTransition && !reduce) document.startViewTransition(run); else run();
+        if (document.startViewTransition && !reduce) { const vt = document.startViewTransition(run); vt.ready.catch(() => {}); vt.finished.catch(() => {}); } else run();
         if (hasGSAP && window.ScrollTrigger) setTimeout(() => ScrollTrigger.refresh(), 400);
       });
     });

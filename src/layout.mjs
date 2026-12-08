@@ -97,6 +97,7 @@ ${body}
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
 <script src="${r}assets/js/site.js?v={{V}}" defer></script>
+<script src="${r}assets/js/quest.js?v={{V}}" defer></script>
 </body>
 </html>
 `;

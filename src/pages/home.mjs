@@ -111,6 +111,29 @@ export default function home(posts) {
   </div>
 </section>
 
+<section class="section section--tight arena-wrap" aria-labelledby="ab-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div><p class="kicker" data-reveal>Mini-game &middot; 4 rounds</p><h2 id="ab-h" data-split>Call the <em>A/B test.</em></h2></div>
+      <p class="lede" data-reveal>Four real results from my campaigns. Pick the winner before I show the data. Media buyers guess right about half the time.</p>
+    </div>
+    <div class="arena" data-arena data-reveal>
+      <div class="arena__top"><span class="arena__round">Round <b data-ab-n>1</b> of 4</span><span class="arena__score">Score <b data-ab-score>0</b></span></div>
+      <p class="arena__ctx" data-ab-ctx></p>
+      <h3 class="arena__q" data-ab-q></h3>
+      <div class="arena__opts" data-ab-opts></div>
+      <div class="arena__result" data-ab-result hidden aria-live="polite"></div>
+      <div class="arena__foot"><button class="btn btn--blue" data-ab-next hidden>Next round</button></div>
+    </div>
+  </div>
+  <script type="application/json" id="ab-data">${JSON.stringify([
+    { ctx: '5-day Meta test, &#8377;493 budget', q: 'Which audience got cheaper landing-page views?', opts: [['Women', 2.18, '&#8377;2.18 per view'], ['Men', 2.47, '&#8377;2.47 per view']], win: 0, why: 'The algorithm sent 68% of reach to men, yet women were 12% cheaper per landing-page view. Budget moved to the cheaper audience.' },
+    { ctx: 'June Instagram sprint, 269.9K views', q: 'Who watched most of the content?', opts: [['Existing followers', 28, '28% of views'], ['Non-followers', 72, '72% of views']], win: 1, why: 'Hooks and formats were written for strangers, so discovery did the heavy lifting. Link taps rose 320%.' },
+    { ctx: 'Same Meta test, 415 link clicks', q: 'How many of those clicks actually saw the landing page?', opts: [['About three in four', 75, 'would be 311 of 415'], ['About half', 50.4, '209 of 415']], win: 1, why: 'Half the paid clicks were lost before the page loaded. Fixing load speed was worth more than any creative change.' },
+    { ctx: 'Google Business Profile, Kanpur manufacturer', q: 'Which search showed the business more often?', opts: [['&ldquo;balaji industries&rdquo;', 72, '72 searches'], ['&ldquo;industries in kanpur&rdquo;', 90, '90 searches']], win: 1, why: 'A generic category search beat the brand name. People were finding a supplier, not looking one up, so the profile was written for that search.' }
+  ]).replace(/</g, '\u003c')}</script>
+</section>
+
 <section class="section section--white" aria-labelledby="work-h">
   <div class="wrap">
     <div class="section__head">
