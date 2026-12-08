@@ -18,7 +18,7 @@ export default function work() {
 <section class="phero" data-enter aria-labelledby="w-h">
   <div class="wrap phero__row">
     <div>
-      <h1 id="w-h" data-split>Work that moved a number.</h1>
+      <h1 id="w-h" data-split>Work that moved a <em>number.</em></h1>
       <p class="lede" data-e="1">Four full case studies, then everything else: ad tests, dashboards, SEO audits, shoots and the small tools I built to get campaigns out the door.</p>
     </div>
     <div class="phero__stats" data-e="1">
@@ -39,7 +39,7 @@ export default function work() {
 <section class="section" aria-labelledby="more-h">
   <div class="wrap">
     <div class="section__head">
-      <h2 id="more-h" data-split>Everything else I&rsquo;ve shipped.</h2>
+      <h2 id="more-h" data-split>Everything else <em>I&rsquo;ve shipped.</em></h2>
       <p class="lede" data-reveal>Filter by the kind of work. Cards with a post or a live page open it in a new tab.</p>
     </div>
     <div class="filters" data-filters="#grid" role="group" aria-label="Filter projects">

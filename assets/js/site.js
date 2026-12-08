@@ -179,7 +179,7 @@
         } else { p.x += p.vx * dt; p.a -= dt * 1.6; }
         const conv = !p.out && p.y > .75;
         ctx.globalAlpha = Math.max(0, p.a) * (conv ? 1 : .85);
-        ctx.fillStyle = conv ? '#FF5B2E' : (p.out ? '#3A4A8F' : '#8EA0FF');
+        ctx.fillStyle = conv ? '#FFCBA8' : (p.out ? '#4A4370' : '#C7B8FF');
         ctx.beginPath(); ctx.arc(W / 2 + p.x * W, p.y * H, conv ? p.r + .8 : p.r, 0, 6.283); ctx.fill();
       }
       parts = parts.filter(p => p.y < 1.02 && p.a > 0);
@@ -193,7 +193,7 @@
       for (let i = 0; i <= 40; i++) { const y = i / 40; pts.push([50 + half(y) * 100, y * 100]); }
       const left = pts.map(([x, y]) => [100 - x, y]).reverse();
       const d = 'M' + pts.map(p => p.join(',')).join(' L') + ' L' + left.map(p => p.join(',')).join(' L') + ' Z';
-      svg.innerHTML = `<defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E4BFF" stop-opacity=".22"/><stop offset="1" stop-color="#FF5B2E" stop-opacity=".22"/></linearGradient></defs><path d="${d}" fill="url(#fg)" stroke="rgba(142,160,255,.35)" stroke-width=".35" vector-effect="non-scaling-stroke"/>`;
+      svg.innerHTML = `<defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C7B8FF" stop-opacity=".2"/><stop offset="1" stop-color="#FFCBA8" stop-opacity=".22"/></linearGradient></defs><path d="${d}" fill="url(#fg)" stroke="rgba(199,184,255,.4)" stroke-width=".35" vector-effect="non-scaling-stroke"/>`;
     }
     resize(); addEventListener('resize', resize);
     if (!reduce) {

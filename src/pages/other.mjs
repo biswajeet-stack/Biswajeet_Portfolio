@@ -9,7 +9,7 @@ export function linkedin(posts) {
 <section class="phero" data-enter aria-labelledby="p-h">
   <div class="wrap phero__row">
     <div>
-      <h1 id="p-h" data-split>Every post, from the first to this week&rsquo;s.</h1>
+      <h1 id="p-h" data-split>Every post, from the first to <em>this week&rsquo;s.</em></h1>
       <p class="lede" data-e="1">All ${posts.length} of my LinkedIn posts, pulled into one place: campaign breakdowns, playbooks, certifications and career moments. Each card opens the original post.</p>
       <div class="hero__ctas" data-e="1"><a class="btn btn--blue" href="${SITE.linkedin}" target="_blank" rel="noopener" data-magnetic>${icon(r, 'linkedin')}Follow on LinkedIn</a></div>
     </div>
@@ -88,7 +88,7 @@ export function experience() {
 <section class="phero" data-enter aria-labelledby="e-h">
   <div class="wrap phero__row">
     <div>
-      <h1 id="e-h" data-split>Two years in, a team already led.</h1>
+      <h1 id="e-h" data-split>Two years in, a team <em>already led.</em></h1>
       <p class="lede" data-e="1">From teaching a grade-10 class to leading a 9-person marketing team at a rocket company. MBA in progress at Lovely Professional University.</p>
     </div>
     <div class="phero__stats" data-e="1">
@@ -119,7 +119,7 @@ export function experience() {
   <div class="wrap">
     <div class="section__head"><h2 id="ce-h" data-split>Certifications.</h2><p class="lede" data-reveal>Each one links to the LinkedIn post where I shared it, certificate included. Plus LinkedIn Business Analysis &amp; Process Management (Oct 2024).</p></div>
     <div class="certs">
-      ${CERTS.map(([t, s, img, id]) => `<a class="cert" href="https://www.linkedin.com/feed/update/urn:li:activity:${id}/" target="_blank" rel="noopener" data-reveal><div class="cert__img"><img src="assets/img/li/${img}" alt="" loading="lazy"></div><div class="cert__body"><b>${t}</b><span>${s}</span></div></a>`).join('')}
+      ${CERTS.map(([t, s, img, id]) => `<a class="cert" href="https://www.linkedin.com/feed/update/urn:li:activity:${id}/" target="_blank" rel="noopener" data-reveal><div class="cert__img" style="--img:url(assets/img/li/${img})"><img src="assets/img/li/${img}" alt="" loading="lazy"></div><div class="cert__body"><b>${t}</b><span>${s}</span></div></a>`).join('')}
     </div>
   </div>
 </section>
@@ -142,7 +142,7 @@ export function contact() {
 <section class="contact" data-enter aria-labelledby="ct-h">
   <div class="wrap contact__grid">
     <div>
-      <h1 id="ct-h" data-split>Hiring for growth? Let&rsquo;s talk.</h1>
+      <h1 id="ct-h" data-split>Hiring for growth? <em>Let&rsquo;s talk.</em></h1>
       <p class="lede" data-e="1">I&rsquo;m looking for a performance, growth or marketing-automation role where I own numbers, not just tasks. Email is fastest; I reply within a day.</p>
       <a class="mail" href="mailto:${SITE.email}" data-e="1">${SITE.email}</a>
       <div class="hero__ctas" data-e="1">
@@ -153,8 +153,8 @@ export function contact() {
     <div data-e="2">
       <div class="ways">
         <a class="way" href="${SITE.linkedin}" target="_blank" rel="noopener"><span class="ic">${icon(r, 'linkedin')}</span><div><b>LinkedIn</b><span>3,980 followers, 72 posts</span></div>${ext}</a>
-        <a class="way" href="${SITE.resume}" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#C2401A" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14h6M9 17h4"/></svg></span><div><b>Résumé</b><span>Two pages, PDF</span></div>${ext}</a>
-        <a class="way" href="${SITE.github}" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="#0A1330" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg></span><div><b>GitHub</b><span>The pages and tools I&rsquo;ve built</span></div>${ext}</a>
+        <a class="way" href="${SITE.resume}" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFCBA8" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14h6M9 17h4"/></svg></span><div><b>Résumé</b><span>Two pages, PDF</span></div>${ext}</a>
+        <a class="way" href="${SITE.github}" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg></span><div><b>GitHub</b><span>The pages and tools I&rsquo;ve built</span></div>${ext}</a>
       </div>
       <dl class="facts" style="margin-top:28px">
         <div><dt>Based in</dt><dd>Raipur, India</dd></div>
@@ -177,6 +177,6 @@ export function notFound() {
     path: '404.html', active: '',
     title: 'Page not found | Biswajeet Parida',
     desc: 'This page does not exist.',
-    body: `<section class="contact" data-enter aria-labelledby="nf-h"><div class="wrap"><h1 id="nf-h" data-split>This page bounced.</h1><p class="lede" data-e="1">The link is broken or the page moved. Everything worth seeing is one click away.</p><div class="hero__ctas" data-e="1"><a class="btn btn--blue" href="{{BASE}}index.html">Go home ${arrow}</a><a class="btn btn--ghost" href="{{BASE}}work.html">See the work</a></div></div></section>`,
+    body: `<section class="contact" data-enter aria-labelledby="nf-h"><div class="wrap"><h1 id="nf-h" data-split>This page <em>bounced.</em></h1><p class="lede" data-e="1">The link is broken or the page moved. Everything worth seeing is one click away.</p><div class="hero__ctas" data-e="1"><a class="btn btn--blue" href="{{BASE}}index.html">Go home ${arrow}</a><a class="btn btn--ghost" href="{{BASE}}work.html">See the work</a></div></div></section>`,
   };
 }

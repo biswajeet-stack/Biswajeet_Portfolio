@@ -35,7 +35,7 @@ export function layout({ path, title, desc, body, active = '', navTone = 'light'
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="author" content="${SITE.name}">
-<meta name="theme-color" content="#070D24">
+<meta name="theme-color" content="#0E0C1D">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
@@ -44,7 +44,7 @@ export function layout({ path, title, desc, body, active = '', navTone = 'light'
 <link rel="icon" href="${r}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Geist:wght@300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${r}assets/css/site.css">
 <script>document.documentElement.classList.add('js')</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=${SITE.ga}"></script>
@@ -73,7 +73,7 @@ ${body}
 </main>
 <section class="close" aria-labelledby="close-h">
   <div class="wrap">
-    <h2 class="close__big" id="close-h"><a href="${r}contact.html">Let&rsquo;s grow something.</a></h2>
+    <h2 class="close__big" id="close-h"><a href="${r}contact.html">Let&rsquo;s grow <em>something.</em></a></h2>
     <div class="close__row">
       <p>Open to performance, growth and marketing-automation roles in Delhi NCR, Bengaluru or remote. I reply within a day.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap">

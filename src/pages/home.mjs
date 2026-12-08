@@ -25,7 +25,7 @@ export default function home(posts) {
   <div class="wrap hero__grid">
     <div>
       <div class="hero__status" data-e="1"><span class="pulse"></span>Open to roles in Delhi NCR, Bengaluru or remote</div>
-      <h1 id="hero-h" data-split>I turn attention into leads you can count.</h1>
+      <h1 id="hero-h" data-split>I turn attention into leads you can <em>count.</em></h1>
       <p class="lede" data-e="1">I&rsquo;m Biswajeet, a performance marketer who builds the whole funnel: the ads, the content, and the automation that catches every lead. In my last role that meant 500+ leads at under ₹600 each for a space-tech startup, and 660K people reached without a rupee of ad spend.</p>
       <div class="hero__ctas" data-e="1">
         <a class="btn btn--blue" href="work.html" data-magnetic>See the work ${arrow}</a>
@@ -61,7 +61,7 @@ export default function home(posts) {
 <section class="section" aria-labelledby="do-h">
   <div class="wrap">
     <div class="section__head">
-      <h2 id="do-h" data-split>Three jobs, one funnel.</h2>
+      <h2 id="do-h" data-split>Three jobs, <em>one funnel.</em></h2>
       <p class="lede" data-reveal>Most marketers pick a lane. I work across the three that decide whether a campaign pays: buying attention, earning it, and never losing the lead once it arrives.</p>
     </div>
     <div class="disc">
@@ -114,7 +114,7 @@ export default function home(posts) {
 <section class="section section--white" aria-labelledby="work-h">
   <div class="wrap">
     <div class="section__head">
-      <h2 id="work-h" data-split>Selected work, with the numbers.</h2>
+      <h2 id="work-h" data-split>Selected work, <em>with the numbers.</em></h2>
       <div data-reveal><p class="lede" style="margin-bottom:20px">Four projects told end to end: the problem, what I set up, and what moved.</p><a class="link" href="work.html">See every project &rarr;</a></div>
     </div>
     <div class="feature">
@@ -127,7 +127,7 @@ export default function home(posts) {
   <div class="wrap statement__grid">
     <div class="statement__photo" data-reveal><img src="assets/img/li/7478635591723761664-0.jpg" alt="The Voice of the Mission Award trophy held up outside the OmSpace office" loading="lazy" data-parallax></div>
     <div>
-      <p class="kicker" style="color:#8EA0FF" data-reveal>Voice of the Mission Award, OMSPACE EMERGENCE 6.0</p>
+      <p class="kicker" data-reveal>Voice of the Mission Award, OMSPACE EMERGENCE 6.0</p>
       <h2 id="st-h" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Recognition</h2>
       <blockquote data-reveal>&ldquo;A voice is only as strong as <span class="hl">the team behind it.</span>&rdquo;</blockquote>
       <cite data-reveal>From my post accepting the award for leading OmSpace&rsquo;s 9-person marketing team.</cite>
@@ -144,7 +144,7 @@ export default function home(posts) {
 <section class="section" aria-labelledby="li-h">
   <div class="wrap">
     <div class="section__head">
-      <h2 id="li-h" data-split>I write about the work, in public.</h2>
+      <h2 id="li-h" data-split>I write about the work, <em>in public.</em></h2>
       <div data-reveal><p class="lede" style="margin-bottom:20px">72 LinkedIn posts so far: campaign breakdowns, playbooks and the occasional opinion. My most-read one reached 39.5K people.</p><a class="link" href="linkedin.html">Read all 72 posts &rarr;</a></div>
     </div>
     <div class="counts" data-inview style="margin-bottom:56px">
@@ -160,7 +160,7 @@ export default function home(posts) {
 <section class="section section--white section--tight" aria-labelledby="b-h">
   <div class="wrap">
     <div class="section__head">
-      <h2 id="b-h" data-split>I also build the pages.</h2>
+      <h2 id="b-h" data-split>I also build <em>the pages.</em></h2>
       <p class="lede" data-reveal>When a campaign needs an RSVP page, a quiz or a lead magnet by Friday, I ship it myself. All of these are live.</p>
     </div>
     <div class="worklist">
