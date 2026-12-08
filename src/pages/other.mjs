@@ -119,7 +119,7 @@ export function experience() {
   <div class="wrap">
     <div class="section__head"><h2 id="ce-h" data-split>Certifications.</h2><p class="lede" data-reveal>Each one links to the LinkedIn post where I shared it, certificate included. Plus LinkedIn Business Analysis &amp; Process Management (Oct 2024).</p></div>
     <div class="certs">
-      ${CERTS.map(([t, s, img, id]) => `<a class="cert" href="https://www.linkedin.com/feed/update/urn:li:activity:${id}/" target="_blank" rel="noopener" data-reveal><div class="cert__img" style="--img:url(assets/img/li/${img})"><img src="assets/img/li/${img}" alt="" loading="lazy"></div><div class="cert__body"><b>${t}</b><span>${s}</span></div></a>`).join('')}
+      ${CERTS.map(([t, s, img, id]) => `<a class="cert" href="https://www.linkedin.com/feed/update/urn:li:activity:${id}/" target="_blank" rel="noopener" data-reveal><div class="cert__img" style="background-image:url(assets/img/li/${img})"><img src="assets/img/li/${img}" alt="" loading="lazy"></div><div class="cert__body"><b>${t}</b><span>${s}</span></div></a>`).join('')}
     </div>
   </div>
 </section>

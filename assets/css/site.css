@@ -332,11 +332,12 @@ main > section { position: relative; }
 
 /* ---------- Image frames: show the whole picture over a blurred copy of itself ---------- */
 .case__media, .tile__media, .post__media, .cert__img, .cs-cover {
-  position: relative; overflow: hidden; isolation: isolate; background: #15122A;
+  position: relative; overflow: hidden; isolation: isolate;
+  background-color: #15122A; background-size: 0 0; background-repeat: no-repeat;
 }
 .case__media::before, .tile__media::before, .post__media::before, .cert__img::before, .cs-cover::before {
   content: ""; position: absolute; inset: -40px; z-index: -1;
-  background: var(--img) center / cover no-repeat;
+  background-image: inherit; background-size: cover; background-position: center; background-repeat: no-repeat;
   filter: blur(30px) saturate(1.25) brightness(.5);
 }
 .case__media img, .tile__media img, .post__media img, .cert__img img, .cs-cover img {

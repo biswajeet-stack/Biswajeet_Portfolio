@@ -7,7 +7,7 @@ const fmtDate = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { mo
 const k = n => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 1 : 1).replace(/\.0$/, '') + 'K' : String(n);
 
 export function postCard(p, r, { lazy = true } = {}) {
-  const img = p.imgs[0] ? `<div class="post__media" style="--img:url(${r}assets/img/li/${p.imgs[0]})"><img src="${r}assets/img/li/${p.imgs[0]}" alt="" loading="${lazy ? 'lazy' : 'eager'}" decoding="async"></div>` : '';
+  const img = p.imgs[0] ? `<div class="post__media" style="background-image:url(${r}assets/img/li/${p.imgs[0]})"><img src="${r}assets/img/li/${p.imgs[0]}" alt="" loading="${lazy ? 'lazy' : 'eager'}" decoding="async"></div>` : '';
   const title = p.title.replace(/^[^\p{L}\p{N}"“]+/u, '').trim();
   const body = p.body.replace(/https?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim();
   return `<a class="post" href="${p.url}" target="_blank" rel="noopener" data-cat="${p.cat}">
@@ -24,7 +24,7 @@ export function postCard(p, r, { lazy = true } = {}) {
 export function caseCard(c, r, variant) {
   return `<a class="case case--${variant}" href="${r}case-studies/${c.slug}.html" data-reveal data-cat="${c.cats}">
   <span class="case__go">${arrow}</span>
-  <div class="case__media" style="--img:url(${r}${c.img})"><img src="${r}${c.img}" alt="" loading="lazy" decoding="async"></div>
+  <div class="case__media" style="background-image:url(${r}${c.img})"><img src="${r}${c.img}" alt="" loading="lazy" decoding="async"></div>
   <div class="case__body">
     <div class="case__meta"><span>${esc(c.org)}</span><span>${c.year}</span></div>
     <h3>${esc(c.title)}</h3>
@@ -39,7 +39,7 @@ export function tile(m, r) {
   const attrs = m.href ? ` href="${m.href}" target="_blank" rel="noopener"` : '';
   const out = m.href ? (m.href.includes('linkedin.com') ? 'Read the post' : 'Open the live page') : 'From my résumé';
   return `<${tag} class="tile"${attrs} data-cat="${m.cats}" data-reveal>
-  <div class="tile__media" style="--img:url(${r}${m.img})"><img src="${r}${m.img}" alt="" loading="lazy" decoding="async"></div>
+  <div class="tile__media" style="background-image:url(${r}${m.img})"><img src="${r}${m.img}" alt="" loading="lazy" decoding="async"></div>
   <div class="tile__body">
     <h3>${esc(m.title)}</h3>
     <p>${esc(m.what)}</p>

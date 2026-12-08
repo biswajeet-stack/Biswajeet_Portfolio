@@ -20,7 +20,7 @@ function page(c, { facts, sections, cover }) {
     <h1 id="c-h" data-split>${esc(c.title)}</h1>
     <p class="lede" data-e="1">${esc(c.short)}</p>
     <dl class="cs-facts" data-e="1">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
-    <div class="cs-cover" data-e="2" style="--img:url(${R}${cover || c.img})"><img src="${R}${cover || c.img}" alt=""></div>
+    <div class="cs-cover" data-e="2" style="background-image:url(${R}${cover || c.img})"><img src="${R}${cover || c.img}" alt=""></div>
   </div>
 </section>
 <section class="section" aria-label="Case study">
