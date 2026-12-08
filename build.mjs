@@ -9,11 +9,14 @@ import cases from './src/pages/cases.mjs';
 import { linkedin, experience, contact, notFound } from './src/pages/other.mjs';
 
 const BASE = process.env.BASE || '/Biswajeet_Portfolio/';
+// cache-busting stamp for the CSS and JS links: a hash of their contents
+import crypto from 'node:crypto';
+const V = crypto.createHash('sha1').update(fs.readFileSync('assets/css/site.css')).update(fs.readFileSync('assets/js/site.js')).digest('hex').slice(0, 8);
 const posts = JSON.parse(fs.readFileSync('src/data/posts.json', 'utf8'));
 
 const pages = [home(posts), work(), ...cases(), linkedin(posts), experience(), contact(), notFound()];
 for (const p of pages) {
-  let html = layout(p).replaceAll('{{BASE}}', BASE);
+  let html = layout(p).replaceAll('{{BASE}}', BASE).replaceAll('{{V}}', V);
   if (p.path === '404.html') {
     // the 404 page is served at any depth, so its own links must be absolute
     html = html.replace(/(href|src)="(?!https?:|mailto:|#|\/|data:)([^"]+)"/g, `$1="${BASE}$2"`);
