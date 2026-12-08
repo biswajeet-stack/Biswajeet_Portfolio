@@ -302,52 +302,53 @@
     new IntersectionObserver(([e], o) => { if (e.isIntersecting) { ring.style.strokeDashoffset = c * (1 - val / 100); o.disconnect(); } }, { threshold: .4 }).observe(g);
   });
 
-  /* ---------- Instagram reels: load Instagram's embed only when Play is pressed ---------- */
+  /* ---------- Instagram reels: uniform posters; Play opens Instagram's player in a pop-up ---------- */
   let igScript;
   const loadIG = () => igScript || (igScript = new Promise((res, rej) => {
     const sc = document.createElement('script');
     sc.src = 'https://www.instagram.com/embed.js'; sc.async = true;
-    sc.onload = res; sc.onerror = rej;
+    sc.onload = res; sc.onerror = () => { igScript = null; rej(); };
     document.body.appendChild(sc);
   }));
-  $$('[data-reel]').forEach(card => {
-    const play = $('.reel__play', card);
-    play?.addEventListener('click', async () => {
+  const reelCards = $$('[data-reel]');
+  if (reelCards.length) {
+    const dlg = document.createElement('dialog');
+    dlg.className = 'reel-modal';
+    dlg.setAttribute('data-lenis-prevent', '');
+    dlg.setAttribute('aria-label', 'Instagram reel');
+    document.body.appendChild(dlg);
+    let wait;
+    const close = () => dlg.open && dlg.close();
+    dlg.addEventListener('close', () => { clearInterval(wait); dlg.innerHTML = ''; dlg.classList.remove('is-ready'); lenis?.start(); });
+    dlg.addEventListener('click', e => { if (e.target === dlg) close(); });
+    const open = async (card) => {
       const url = card.dataset.reel;
-      if (card.classList.contains('is-failed')) { window.open(url, '_blank', 'noopener'); return; }
-      card.classList.add('is-loading');
-      play.disabled = true;
-      const holder = document.createElement('div');
-      holder.className = 'reel__embed';
-      holder.innerHTML = `<blockquote class="instagram-media" data-instgrm-permalink="${url}?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"><a href="${url}" target="_blank" rel="noopener">View this reel on Instagram</a></blockquote>`;
-      card.appendChild(holder);
-      try {
-        await loadIG();
-        window.instgrm?.Embeds.process();
-        // Instagram swaps the blockquote for an iframe and sizes it once the post loads.
-        // Show it only when it has a real height; a private or deleted reel never gets one.
-        const started = Date.now();
-        const wait = setInterval(() => {
-          const f = $('iframe', holder);
-          if (f && f.offsetHeight > 150) {
-            clearInterval(wait);
-            card.classList.remove('is-loading'); card.classList.add('is-playing');
-          } else if (Date.now() - started > 12000) {
-            clearInterval(wait);
-            holder.remove();
-            card.classList.remove('is-loading'); card.classList.add('is-failed');
-            play.disabled = false;
-            play.lastChild.textContent = 'Watch on Instagram';
-          }
-        }, 150);
-      } catch {
-        card.classList.remove('is-loading');
-        holder.remove();
-        window.open(url, '_blank', 'noopener');
-        play.disabled = false;
-      }
+      const title = $('h3', card)?.textContent || 'Reel';
+      dlg.innerHTML = `<button class="reel-modal__x" type="button" aria-label="Close">&times;</button>
+        <div class="reel-modal__wait"><i></i><span>Loading Instagram&rsquo;s player&hellip;</span></div>
+        <blockquote class="instagram-media" data-instgrm-permalink="${url}?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"><a href="${url}" target="_blank" rel="noopener">${title}</a></blockquote>`;
+      $('.reel-modal__x', dlg).addEventListener('click', close);
+      dlg.showModal();
+      lenis?.stop();
       window.Quest?.award('reel');
-      if (hasGSAP && window.ScrollTrigger) setTimeout(() => ScrollTrigger.refresh(), 1500);
-    });
-  });
+      const fail = () => {
+        clearInterval(wait);
+        const w = $('.reel-modal__wait', dlg);
+        if (w) w.innerHTML = `<span>Instagram&rsquo;s player didn&rsquo;t load here.</span><a href="${url}" target="_blank" rel="noopener">Watch it on Instagram &rarr;</a>`;
+      };
+      try { await loadIG(); } catch { return fail(); }
+      window.instgrm?.Embeds.process();
+      // Instagram sizes its iframe once the reel loads; a private or deleted reel never gets a height.
+      const started = Date.now();
+      wait = setInterval(() => {
+        const f = $('iframe', dlg);
+        if (f && f.offsetHeight > 150) { clearInterval(wait); dlg.classList.add('is-ready'); }
+        else if (Date.now() - started > 12000) fail();
+      }, 150);
+    };
+    reelCards.forEach(card => card.addEventListener('click', () => open(card))); // the play button inside is the keyboard target
+    // Warm up Instagram's script when the reels come near the screen, so Play feels instant.
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); loadIG().catch(() => {}); } }, { rootMargin: '400px' });
+    io.observe(reelCards[0]);
+  }
 })();

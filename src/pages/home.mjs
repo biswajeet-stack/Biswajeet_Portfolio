@@ -59,6 +59,17 @@ export default function home(posts) {
 
 <div class="marquee" aria-label="Tools I use every week"><div class="marquee__track">${marquee}${marquee.replace(/<span class="marquee__item"/g, '<span class="marquee__item" aria-hidden="true"')}</div></div>
 
+${REELS.length ? `<section class="section section--tight" aria-labelledby="reels-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div><p class="kicker" data-reveal>Reels I made</p><h2 id="reels-h" data-split>Short films, <em>shot on a phone.</em></h2></div>
+      <p class="lede" data-reveal>Concept, shoot and edit, all mine, from my creator account @biswajeet_capture. Tap any reel to watch it here.</p>
+    </div>
+    <div class="reels">${REELS.map(m => reelCard(m, r)).join('')}</div>
+  </div>
+</section>
+
+` : ''}
 <section class="section" aria-labelledby="do-h">
   <div class="wrap">
     <div class="section__head">
@@ -165,17 +176,7 @@ export default function home(posts) {
   </div>
 </section>
 
-${REELS.length ? `<section class="section section--tight" aria-labelledby="reels-h">
-  <div class="wrap">
-    <div class="section__head">
-      <div><p class="kicker" data-reveal>Reels I made</p><h2 id="reels-h" data-split>Short films, <em>shot on a phone.</em></h2></div>
-      <p class="lede" data-reveal>Concept, shoot and edit, all mine, from my creator account @biswajeet_capture. Press play to watch them here.</p>
-    </div>
-    <div class="reels">${REELS.map(m => reelCard(m, r)).join('')}</div>
-  </div>
-</section>
-
-` : ''}<section class="section" aria-labelledby="li-h">
+<section class="section" aria-labelledby="li-h">
   <div class="wrap">
     <div class="section__head">
       <h2 id="li-h" data-split>I write about the work, <em>in public.</em></h2>

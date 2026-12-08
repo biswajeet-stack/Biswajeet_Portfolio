@@ -48,22 +48,20 @@ export function tile(m, r) {
 </${tag}>`;
 }
 
-// Instagram reel card: a styled cover until Play is pressed, then Instagram's own embed.
+// Instagram reel card: a uniform 9:16 poster with the reel's thumbnail. Play opens Instagram's player in a pop-up.
 export function reelCard(m, r) {
   const id = (m.url.match(/instagram\.com\/(?:reel|reels|p|tv)\/([A-Za-z0-9_-]+)/) || [])[1];
   if (!id) throw new Error('Not an Instagram post or reel link: ' + m.url);
   const kind = /\/p\//.test(m.url) ? 'p' : 'reel';
   const permalink = `https://www.instagram.com/${kind}/${id}/`;
+  const thumb = m.thumb ? r + m.thumb : `https://www.instagram.com/p/${id}/media/?size=l`;
   return `<article class="reel" data-reel="${permalink}" data-reveal>
-  <div class="reel__cover">
-    ${m.account ? `<span class="reel__acct"><img src="${r}assets/icons/instagram.svg" alt="" width="16" height="16">@${esc(m.account)}</span>` : ''}
-    <div class="reel__mid">
-      <h3>${esc(m.title)}</h3>
-      ${m.stat ? `<p class="reel__stat"><span class="num">${esc(m.stat)}</span> ${esc(m.statLabel || '')}</p>` : ''}
-      ${m.tags?.length ? `<p class="reel__tags">${m.tags.map(t => `<span>${esc(t)}</span>`).join('')}</p>` : ''}
-    </div>
-    <button class="reel__play" type="button" aria-label="Play reel: ${esc(m.title)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Play reel</button>
-    <p class="reel__note">Loads Instagram&rsquo;s player &middot; <a href="${permalink}" target="_blank" rel="noopener">Open on Instagram</a></p>
+  <div class="reel__thumb" style="background-image:url('${thumb}')"><img src="${thumb}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('no-thumb')"></div>
+  ${m.account ? `<span class="reel__acct"><img src="${r}assets/icons/instagram.svg" alt="" width="16" height="16">@${esc(m.account)}</span>` : ''}
+  <button class="reel__play" type="button" aria-label="Play reel: ${esc(m.title)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+  <div class="reel__info">
+    <h3>${esc(m.title)}</h3>
+    <p class="reel__meta">${m.stat ? `<span class="reel__stat"><b>${esc(m.stat)}</b> ${esc(m.statLabel || '')}</span>` : ''}${(m.tags || []).map(t => `<span class="reel__tag">${esc(t)}</span>`).join('')}</p>
   </div>
 </article>`;
 }

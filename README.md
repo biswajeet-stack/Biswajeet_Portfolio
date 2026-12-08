@@ -23,7 +23,7 @@ node build.mjs
 
 - `src/data/posts.json`: LinkedIn posts (text, date, category, metrics, images in `assets/img/li/`)
 - `src/data/work.mjs`: case studies, project tiles and web builds
-- `src/data/reels.mjs`: Instagram reels on the home page (link, title, stat, tags). Instagram's player loads only when a visitor presses Play
+- `src/data/reels.mjs`: Instagram reels on the home page (link, title, stat, tags). Cards show the reel thumbnail; Instagram's player opens in a pop-up on click
 - `src/pages/*.mjs`: page templates
 - `src/layout.mjs`: shared head, nav, footer and contact links (`SITE`)
 - `assets/css/site.css` and `assets/js/site.js`: styles and motion (GSAP, ScrollTrigger and Lenis from a CDN)
