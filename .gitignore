@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+Thumbs.db
+# raw LinkedIn scrape, only needed to regenerate posts.json
+src/data/linkedin-raw.json

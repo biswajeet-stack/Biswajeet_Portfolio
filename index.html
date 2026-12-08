@@ -1,881 +1,279 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biswajeet Parida | Digital Growth & Automation</title>
-    
-    <!-- Primary Meta Tags -->
-    <meta name="title" content="Biswajeet Parida | Digital Marketing Strategist">
-    <meta name="description" content="Portfolio of Biswajeet Parida, a Digital Marketing Strategist specializing in marketing automation, SEO, and data visualization based in Ahmedabad.">
-    
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B5ERB8DNP6"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-B5ERB8DNP6');
-    </script>
-    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Icons & Animations -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
-    
-    <!-- Chart.js -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        display: ['Space Grotesk', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: {
-                            50: '#f0fdfa',
-                            100: '#ccfbf1',
-                            500: '#14b8a6', // Teal accent
-                            900: '#134e4a',
-                            dark: '#0f172a', // Slate 900
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        body {
-            background-color: #fafafa;
-            color: #334155;
-            overflow-x: hidden;
-        }
-
-        .bg-grid {
-            background-size: 40px 40px;
-            background-image: linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
-                              linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
-            mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
-            -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
-        }
-
-        .card-hover {
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        .card-hover:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
-            border-color: #cbd5e1;
-        }
-
-        .project-card {
-            transition: opacity 0.3s ease, transform 0.3s ease;
-        }
-
-        ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: transparent; }
-        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
-        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
-
-        .timeline-line::before {
-            content: '';
-            position: absolute;
-            top: 0; bottom: 0; left: 24px; width: 2px;
-            background: #e2e8f0;
-            z-index: 0;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biswajeet Parida | Performance marketer, SEO and marketing automation</title>
+<meta name="description" content="Performance marketer from India: Meta and Google Ads, SEO and content, and the Zoho, Pabbly and Power BI automation behind them. 500+ leads under ₹600 each.">
+<meta name="author" content="Biswajeet Kumar Parida">
+<meta name="theme-color" content="#070D24">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Biswajeet Parida | Performance marketer, SEO and marketing automation">
+<meta property="og:description" content="Performance marketer from India: Meta and Google Ads, SEO and content, and the Zoho, Pabbly and Power BI automation behind them. 500+ leads under ₹600 each.">
+<meta property="og:image" content="assets/img/li/7478635591723761664-0.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5ERB8DNP6"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B5ERB8DNP6');</script>
 </head>
-<body class="antialiased selection:bg-brand-500 selection:text-white">
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="index.html" aria-label="Biswajeet Parida, home">
+      <img src="assets/img/biswajeet.jpg" alt="" width="38" height="38">
+      <span>Biswajeet Parida<small>Performance marketer</small></span>
+    </a>
+    <nav aria-label="Main"><ul class="nav__links"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="work.html">Work</a></li><li><a href="linkedin.html">Posts</a></li><li><a href="experience.html">Experience</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <a class="btn btn--blue nav__cta" href="contact.html" data-magnetic>Hire me</a>
+    <button class="nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+  </div>
+  <div class="nav__progress" aria-hidden="true"></div>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <a href="index.html" aria-current="page">Home</a><a href="work.html">Work</a><a href="linkedin.html">Posts</a><a href="experience.html">Experience</a><a href="contact.html">Contact</a>
+  <p>biswajeetkumarp@gmail.com</p>
+</div>
+<main id="main">
 
-    <nav class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="#" class="font-display font-bold text-xl tracking-tight text-brand-dark">
-                Biswajeet<span class="text-brand-500">.</span>
-            </a>
-            
-            <div class="hidden md:flex gap-8 text-sm font-medium text-slate-600">
-                <a href="#work" class="hover:text-brand-500 transition-colors">Featured Work</a>
-                <a href="#experience" class="hover:text-brand-500 transition-colors">Experience</a>
-                <a href="#education" class="hover:text-brand-500 transition-colors">Education</a>
-                <a href="#certifications" class="hover:text-brand-500 transition-colors">Certs</a>
-            </div>
-
-            <div class="flex items-center gap-4">
-                <a href="mailto:biswajeetkumarp@gmail.com" class="hidden sm:flex bg-brand-dark text-white px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-slate-800 transition-colors">
-                    Let's Talk
-                </a>
-                <button id="menu-btn" class="md:hidden text-slate-600 hover:text-brand-500 focus:outline-none" aria-label="Toggle Mobile Menu">
-                    <i class="fa-solid fa-bars fa-lg"></i>
-                </button>
-            </div>
+<section class="hero" data-enter aria-labelledby="hero-h">
+  <div class="wrap hero__grid">
+    <div>
+      <div class="hero__status" data-e="1"><span class="pulse"></span>Open to roles in Delhi NCR, Bengaluru or remote</div>
+      <h1 id="hero-h" data-split>I turn attention into leads you can count.</h1>
+      <p class="lede" data-e="1">I&rsquo;m Biswajeet, a performance marketer who builds the whole funnel: the ads, the content, and the automation that catches every lead. In my last role that meant 500+ leads at under ₹600 each for a space-tech startup, and 660K people reached without a rupee of ad spend.</p>
+      <div class="hero__ctas" data-e="1">
+        <a class="btn btn--blue" href="work.html" data-magnetic>See the work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="https://drive.google.com/file/d/1xkI-SJkHXlzLqY5tJENBqVXJEDP6NQYG/view?usp=sharing" target="_blank" rel="noopener">Download résumé</a>
+      </div>
+      <div class="hero__proof" data-e="1">
+        <div><span class="num" data-count="9">9</span><span>person team led</span></div>
+        <div><span class="num" data-count="20" data-suf="+">20+</span><span>automations live</span></div>
+        <div><span class="num" data-count="3980">3,980</span><span>LinkedIn followers</span></div>
+      </div>
+    </div>
+    <div class="funnel" data-e="2" aria-label="Funnel from my last role: 660 thousand organic reach, 500 plus paid leads, under 600 rupees per lead, 30 thousand rupees revenue traced in the CRM.">
+      <div class="funnel__top"><span><b>Funnel</b>, OmSpace 2025–26</span><span class="funnel__live"><i></i>Live</span></div>
+      <div class="funnel__stage">
+        <svg class="funnel__shape" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <canvas aria-hidden="true"></canvas>
+        <div class="funnel__rows" aria-hidden="true">
+          <div class="funnel__row"><span class="label">Organic reach, three sprints</span><span class="num"><span data-count="660" data-suf="K+">660K+</span><small>zero ad spend</small></span></div>
+          <div class="funnel__row"><span class="label">Paid leads</span><span class="num"><span data-count="500" data-suf="+">500+</span><small>Meta + Google</small></span></div>
+          <div class="funnel__row"><span class="label">Cost per lead</span><span class="num">&lt;₹<span data-count="600">600</span><small>₹2–3 lakh budget</small></span></div>
+          <div class="funnel__row"><span class="label">Revenue traced in CRM</span><span class="num">₹<span data-count="30" data-suf="K+">30K+</span><small>Razorpay to Zoho</small></span></div>
         </div>
-        
-        <div id="mobile-menu" class="hidden absolute top-20 left-0 w-full bg-white border-b border-slate-200 shadow-lg">
-            <div class="flex flex-col space-y-4 p-6 text-sm font-medium text-slate-600">
-                <a href="#work" class="hover:text-brand-500 block py-2">Featured Work</a>
-                <a href="#experience" class="hover:text-brand-500 block py-2">Experience</a>
-                <a href="#education" class="hover:text-brand-500 block py-2">Education</a>
-                <a href="#certifications" class="hover:text-brand-500 block py-2">Certifications</a>
-            </div>
+      </div>
+      <div class="funnel__foot">
+        <span class="chip"><img src="assets/icons/meta.svg" alt="" width="16" height="16">Meta Ads</span><span class="chip"><img src="assets/icons/googleads.svg" alt="" width="16" height="16">Google Ads</span><span class="chip"><img src="assets/icons/zoho.svg" alt="" width="16" height="16">Zoho CRM</span><span class="chip"><img src="assets/icons/powerbi.svg" alt="" width="16" height="16">Power BI</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-label="Tools I use every week"><div class="marquee__track"><span class="marquee__item"><img src="assets/icons/meta.svg" alt="" width="26" height="26">Meta Ads</span><span class="marquee__item"><img src="assets/icons/googleads.svg" alt="" width="26" height="26">Google Ads</span><span class="marquee__item"><img src="assets/icons/googleanalytics.svg" alt="" width="26" height="26">Google Analytics 4</span><span class="marquee__item"><img src="assets/icons/googletagmanager.svg" alt="" width="26" height="26">Tag Manager</span><span class="marquee__item"><img src="assets/icons/googlesearchconsole.svg" alt="" width="26" height="26">Search Console</span><span class="marquee__item"><img src="assets/icons/semrush.svg" alt="" width="26" height="26">Semrush</span><span class="marquee__item"><img src="assets/icons/zoho.svg" alt="" width="26" height="26">Zoho CRM</span><span class="marquee__item"><img src="assets/icons/powerbi.svg" alt="" width="26" height="26">Power BI</span><span class="marquee__item"><span class="dot" style="background:#2563EB">P</span>Pabbly Connect</span><span class="marquee__item"><img src="assets/icons/n8n.svg" alt="" width="26" height="26">n8n</span><span class="marquee__item"><img src="assets/icons/razorpay.svg" alt="" width="26" height="26">Razorpay</span><span class="marquee__item"><img src="assets/icons/whatsapp.svg" alt="" width="26" height="26">AiSensy WhatsApp</span><span class="marquee__item"><img src="assets/icons/microsoftexcel.svg" alt="" width="26" height="26">Excel</span><span class="marquee__item"><img src="assets/icons/figma.svg" alt="" width="26" height="26">Figma</span><span class="marquee__item"><img src="assets/icons/canva.svg" alt="" width="26" height="26">Canva</span><span class="marquee__item"><img src="assets/icons/storyblok.svg" alt="" width="26" height="26">Storyblok</span><span class="marquee__item"><img src="assets/icons/linkedin.svg" alt="" width="26" height="26">LinkedIn</span><span class="marquee__item"><img src="assets/icons/instagram.svg" alt="" width="26" height="26">Instagram</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/meta.svg" alt="" width="26" height="26">Meta Ads</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/googleads.svg" alt="" width="26" height="26">Google Ads</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/googleanalytics.svg" alt="" width="26" height="26">Google Analytics 4</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/googletagmanager.svg" alt="" width="26" height="26">Tag Manager</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/googlesearchconsole.svg" alt="" width="26" height="26">Search Console</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/semrush.svg" alt="" width="26" height="26">Semrush</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/zoho.svg" alt="" width="26" height="26">Zoho CRM</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/powerbi.svg" alt="" width="26" height="26">Power BI</span><span class="marquee__item" aria-hidden="true"><span class="dot" style="background:#2563EB">P</span>Pabbly Connect</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/n8n.svg" alt="" width="26" height="26">n8n</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/razorpay.svg" alt="" width="26" height="26">Razorpay</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/whatsapp.svg" alt="" width="26" height="26">AiSensy WhatsApp</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/microsoftexcel.svg" alt="" width="26" height="26">Excel</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/figma.svg" alt="" width="26" height="26">Figma</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/canva.svg" alt="" width="26" height="26">Canva</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/storyblok.svg" alt="" width="26" height="26">Storyblok</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/linkedin.svg" alt="" width="26" height="26">LinkedIn</span><span class="marquee__item" aria-hidden="true"><img src="assets/icons/instagram.svg" alt="" width="26" height="26">Instagram</span></div></div>
+
+<section class="section" aria-labelledby="do-h">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="do-h" data-split>Three jobs, one funnel.</h2>
+      <p class="lede" data-reveal>Most marketers pick a lane. I work across the three that decide whether a campaign pays: buying attention, earning it, and never losing the lead once it arrives.</p>
+    </div>
+    <div class="disc">
+      <article class="disc__card" data-reveal data-inview>
+        <div class="frag" aria-hidden="true">
+          <table class="adtable">
+            <thead><tr><th>Campaign</th><th>Leads</th><th>CPL</th></tr></thead>
+            <tbody>
+              <tr><td><span class="camp"><img src="assets/icons/meta.svg" alt="" width="16" height="16">Meta, lead form</span></td><td>500+</td><td class="tag-good">&lt;₹600</td></tr>
+              <tr><td><span class="camp"><img src="assets/icons/meta.svg" alt="" width="16" height="16">5-day test</span></td><td>209 LPV</td><td class="tag-good">₹2.36</td></tr>
+              <tr><td><span class="camp"><img src="assets/icons/googleads.svg" alt="" width="16" height="16">Search</span></td><td>live</td><td>tracked</td></tr>
+            </tbody>
+          </table>
+          <div class="bar-mini"><i style="--w:78%"></i></div>
         </div>
-    </nav>
-
-    <section id="home" class="relative pt-40 pb-20 overflow-hidden">
-        <div class="absolute inset-0 bg-grid pointer-events-none"></div>
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <div class="max-w-4xl" data-aos="fade-up">
-                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-brand-50 border border-brand-100 text-brand-900 rounded-full text-xs font-semibold uppercase tracking-wider mb-8">
-                    <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
-                    Available for Digital Marketing Roles
-                </div>
-                
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-display font-extrabold text-brand-dark tracking-tight leading-[1.1] mb-8">
-                    Architecting <br/>
-                    <span class="text-brand-500">Digital Growth.</span>
-                </h1>
-                
-                <p class="text-lg md:text-xl text-slate-500 leading-relaxed max-w-2xl mb-10">
-                    I combine <span class="text-slate-800 font-semibold">marketing automation</span>, <span class="text-slate-800 font-semibold">performance SEO</span>, and <span class="text-slate-800 font-semibold">data visualization</span> to scale brands and drive measurable ROI. Based in Ahmedabad.
-                </p>
-                
-                <div class="flex flex-wrap gap-4">
-                    <a href="#work" class="bg-brand-500 text-white px-7 py-3.5 rounded-lg font-medium hover:bg-teal-400 transition-transform hover:scale-105 flex items-center gap-2 shadow-lg shadow-brand-500/20">
-                        View Portfolio <i class="fa-solid fa-arrow-down text-sm"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/biswajeet-marketing" target="_blank" rel="noopener noreferrer" class="bg-white text-slate-700 border border-slate-200 px-7 py-3.5 rounded-lg font-medium hover:bg-slate-50 hover:border-slate-300 transition-colors flex items-center gap-2 shadow-sm">
-                        <i class="fa-brands fa-linkedin text-[#0A66C2]"></i> LinkedIn
-                    </a>
-                    <a href="https://drive.google.com/file/d/1xkI-SJkHXlzLqY5tJENBqVXJEDP6NQYG/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="bg-white text-slate-700 border border-slate-200 px-7 py-3.5 rounded-lg font-medium hover:bg-slate-50 hover:border-slate-300 transition-colors flex items-center gap-2 shadow-sm">
-                        <i class="fa-solid fa-file-pdf text-rose-500"></i> Resume
-                    </a>
-                </div>
-            </div>
+        <h3>Paid and performance</h3>
+        <p>Meta and Google Ads planned with the agency, then read like a P&amp;L: cost per lead, drop-off between click and page view, which audience converts cheaper.</p>
+        <ul><li>500+ leads under ₹600 each</li><li>Audience tests that move budget</li><li>PPC and keyword research certified</li></ul>
+      </article>
+      <article class="disc__card" data-reveal>
+        <div class="frag" aria-hidden="true">
+          <div class="gauge" data-val="72">
+            <svg viewBox="0 0 112 112"><circle class="ring-bg" cx="56" cy="56" r="46" fill="none" stroke-width="10"/><circle class="ring" cx="56" cy="56" r="46" fill="none" stroke-width="10" transform="rotate(-90 56 56)"/></svg>
+            <div class="gauge__txt"><span class="num">72</span><div class="muted">SEO score, up from 66</div></div>
+          </div>
+          <div class="kw"><div><span>“industries in kanpur”</span><b>90 searches</b></div><div><span>Organic traffic, 4 weeks</span><b>+12%</b></div></div>
         </div>
-    </section>
-
-    <!-- Stats & Tech Bento -->
-    <section class="py-10 px-6 max-w-7xl mx-auto z-20 relative">
-        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 auto-rows-auto md:auto-rows-[200px]">
-            
-            <div class="bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-sm col-span-1 md:col-span-2 lg:col-span-2 flex flex-col justify-between card-hover" data-aos="fade-up" data-aos-delay="50">
-                <div class="flex justify-between items-start">
-                    <div class="w-12 h-12 bg-slate-50 text-slate-600 rounded-full flex items-center justify-center border border-slate-100">
-                        <i class="fa-solid fa-location-dot text-xl"></i>
-                    </div>
-                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest bg-slate-50 px-3 py-1 rounded-full border border-slate-100">Base Location</span>
-                </div>
-                <div class="mt-4 md:mt-0">
-                    <h3 class="text-2xl md:text-3xl font-bold font-display text-brand-dark mb-1">Ahmedabad, India</h3>
-                    <p class="text-sm text-slate-500 font-medium">Open to Remote / Relocation</p>
-                </div>
-            </div>
-
-            <div class="rounded-3xl p-6 md:p-8 border border-slate-200 shadow-sm col-span-1 md:col-span-1 lg:col-span-2 flex flex-col justify-between card-hover relative overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
-                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Workspace">
-                <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/60 to-transparent"></div>
-                
-                <div class="relative z-10 flex justify-between items-start h-full flex-col">
-                    <div class="px-3 py-1 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-xs font-bold text-white mb-4">Current Role</div>
-                    <div>
-                        <h3 class="text-xl md:text-2xl font-bold font-display text-white mb-1">Digital Marketing Specialist</h3>
-                        <p class="text-sm text-brand-100 font-medium">@ Om Space Rocket & Exploration</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="bg-brand-dark rounded-3xl p-6 md:p-8 border border-slate-800 shadow-lg col-span-1 flex flex-col items-center justify-center text-center card-hover relative overflow-hidden" data-aos="fade-up" data-aos-delay="150">
-                <div class="absolute -right-4 -bottom-4 w-32 h-32 bg-brand-500/20 rounded-full blur-3xl"></div>
-                <h2 class="text-5xl md:text-6xl font-black font-display text-white mb-2 relative z-10">660<span class="text-brand-500">K+</span></h2>
-                <p class="text-xs text-slate-400 font-medium relative z-10 uppercase tracking-wide">Multi-Sprint Organic Reach</p>
-            </div>
-
-            <div class="bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-sm col-span-1 flex flex-col items-center justify-center text-center card-hover" data-aos="fade-up" data-aos-delay="200">
-                <h2 class="text-5xl md:text-6xl font-black font-display text-brand-dark mb-2"><span class="text-brand-500">+</span>680</h2>
-                <p class="text-xs text-slate-500 font-medium uppercase tracking-wide">July Organic Followers</p>
-            </div>
-
-            <div class="bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-sm col-span-1 md:col-span-3 lg:col-span-2 flex flex-col justify-between card-hover" data-aos="fade-up" data-aos-delay="250">
-                <div class="flex justify-between items-start mb-6">
-                    <h3 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest bg-slate-50 px-3 py-1 rounded-full border border-slate-100">Technical Arsenal</h3>
-                </div>
-                <div class="flex flex-wrap gap-2.5">
-                    <span class="px-4 py-2 bg-slate-50 border border-slate-200 text-brand-dark rounded-xl text-sm font-semibold hover:border-brand-500 hover:text-brand-500 transition-colors shadow-sm cursor-default">Pabbly</span>
-                    <span class="px-4 py-2 bg-slate-50 border border-slate-200 text-brand-dark rounded-xl text-sm font-semibold hover:border-brand-500 hover:text-brand-500 transition-colors shadow-sm cursor-default">Google Analytics 4</span>
-                    <span class="px-4 py-2 bg-slate-50 border border-slate-200 text-brand-dark rounded-xl text-sm font-semibold hover:border-brand-500 hover:text-brand-500 transition-colors shadow-sm cursor-default">Power BI</span>
-                    <span class="px-4 py-2 bg-slate-50 border border-slate-200 text-brand-dark rounded-xl text-sm font-semibold hover:border-brand-500 hover:text-brand-500 transition-colors shadow-sm cursor-default">Zoho CRM</span>
-                    <span class="px-4 py-2 bg-slate-50 border border-slate-200 text-brand-dark rounded-xl text-sm font-semibold hover:border-brand-500 hover:text-brand-500 transition-colors shadow-sm cursor-default">Advanced SEO</span>
-                    <span class="px-4 py-2 bg-slate-50 border border-slate-200 text-brand-dark rounded-xl text-sm font-semibold hover:border-brand-500 hover:text-brand-500 transition-colors shadow-sm cursor-default">Figma</span>
-                </div>
-            </div>
-
+        <h3>SEO and content</h3>
+        <p>Technical audits, Google Business Profiles and content calendars that reach people who don&rsquo;t follow you yet. 72% of one sprint&rsquo;s views came from non-followers.</p>
+        <ul><li>Local, technical and international SEO</li><li>Reels, shoots and newsletters</li><li>660K+ organic reach in three sprints</li></ul>
+      </article>
+      <article class="disc__card" data-reveal>
+        <div class="frag" aria-hidden="true">
+          <div class="flow" data-k="h">
+            <div class="flow__node flow__node--in"><img src="assets/icons/razorpay.svg" alt="" width="16" height="16">Payment</div>
+            <div class="flow__node flow__node--hub"><span class="dot" style="width:22px;height:22px;border-radius:6px;background:#2563EB;color:#fff;display:grid;place-items:center;font-size:.7rem;font-weight:800">P</span>Pabbly<br>Connect</div>
+            <div class="flow__node flow__node--out"><img src="assets/icons/zoho.svg" alt="" width="16" height="16">Zoho CRM</div>
+            <div class="flow__node flow__node--out"><img src="assets/icons/whatsapp.svg" alt="" width="16" height="16">WhatsApp</div>
+            <div class="flow__node flow__node--out"><img src="assets/icons/powerbi.svg" alt="" width="16" height="16">Power BI</div>
+          </div>
         </div>
-    </section>
+        <h3>Automation and CRM</h3>
+        <p>The plumbing behind the campaigns: a payment lands in the CRM in real time, the hot lead goes to a salesperson, and the customer gets the right welcome on WhatsApp and email.</p>
+        <ul><li>20+ workflows in Pabbly, AiSensy, n8n</li><li>Zoho CRM and Zoho People set-up</li><li>Power BI lead segmentation</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
 
-    <section id="work" class="py-24">
-        <div class="max-w-7xl mx-auto px-6">
-            
-            <div class="flex flex-col md:flex-row justify-between items-end mb-12" data-aos="fade-up">
-                <div>
-                    <h2 class="text-3xl md:text-4xl font-display font-bold text-brand-dark mb-4">Featured Work</h2>
-                    <p class="text-slate-500 text-lg max-w-xl">A showcase of automated workflows, data dashboards, and omnichannel scaling strategies.</p>
-                </div>
-            </div>
+<section class="section section--white" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="work-h" data-split>Selected work, with the numbers.</h2>
+      <div data-reveal><p class="lede" style="margin-bottom:20px">Four projects told end to end: the problem, what I set up, and what moved.</p><a class="link" href="work.html">See every project &rarr;</a></div>
+    </div>
+    <div class="feature">
+      <a class="case case--a" href="case-studies/paid-lead-engine.html" data-reveal data-cat="paid data automation">
+  <span class="case__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  <div class="case__media"><img src="assets/img/li/7406980680095744000-0.jpg" alt="" loading="lazy" decoding="async"></div>
+  <div class="case__body">
+    <div class="case__meta"><span>OmSpace Rocket &amp; Exploration</span><span>2025–26</span></div>
+    <h3>500+ paid leads at under ₹600 each</h3>
+    <p>Meta and Google Ads for a deep-tech education launch, with the tracking to prove what each rupee did.</p>
+    <div class="case__kpis"><div><span class="num">500+</span><span>leads</span></div><div><span class="num"><₹600</span><span>cost per lead</span></div><div><span class="num">₹30K+</span><span>revenue traced</span></div></div>
+  </div>
+</a><a class="case case--b" href="case-studies/automation-system.html" data-reveal data-cat="automation data">
+  <span class="case__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  <div class="case__media"><img src="assets/img/li/7381000848589451264-0.jpg" alt="" loading="lazy" decoding="async"></div>
+  <div class="case__body">
+    <div class="case__meta"><span>OmSpace Rocket &amp; Exploration</span><span>2025–26</span></div>
+    <h3>A payment that onboards the customer by itself</h3>
+    <p>Razorpay to Zoho CRM in real time, round-robin lead routing, tiered WhatsApp and email onboarding. 20+ workflows.</p>
+    <div class="case__kpis"><div><span class="num">20+</span><span>live workflows</span></div><div><span class="num">0</span><span>manual lead entry</span></div><div><span class="num">Real-time</span><span>CRM sync</span></div></div>
+  </div>
+</a><a class="case case--c" href="case-studies/local-seo-shri-balaji.html" data-reveal data-cat="seo">
+  <span class="case__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  <div class="case__media"><img src="assets/img/li/7314855110101123073-0.jpg" alt="" loading="lazy" decoding="async"></div>
+  <div class="case__body">
+    <div class="case__meta"><span>Shri Balaji Industries</span><span>Nov 2024 – Apr 2025</span></div>
+    <h3>A Kanpur manufacturer, found on Google</h3>
+    <p>Google Business Profile and local SEO for Shri Balaji Industries over six months, tracked monthly.</p>
+    <div class="case__kpis"><div><span class="num">1,870+</span><span>profile views</span></div><div><span class="num">602</span><span>searches shown</span></div><div><span class="num">286+</span><span>customer actions</span></div></div>
+  </div>
+</a><a class="case case--d" href="case-studies/omspace-organic-growth.html" data-reveal data-cat="content seo">
+  <span class="case__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  <div class="case__media"><img src="assets/img/li/7478658753907658752-0.jpg" alt="" loading="lazy" decoding="async"></div>
+  <div class="case__body">
+    <div class="case__meta"><span>OmSpace Rocket &amp; Exploration</span><span>May–Jul 2026</span></div>
+    <h3>660K+ organic reach with zero ad spend</h3>
+    <p>Three content sprints across Instagram, LinkedIn and X for an aerospace startup, built to pull non-followers in.</p>
+    <div class="case__kpis"><div><span class="num">660K+</span><span>organic reach</span></div><div><span class="num">72%</span><span>views from non-followers</span></div><div><span class="num">+320%</span><span>link taps</span></div></div>
+  </div>
+</a>
+    </div>
+  </div>
+</section>
 
-            <!-- Filters -->
-            <div class="flex flex-wrap gap-3 mb-12" data-aos="fade-up">
-                <button class="filter-btn active px-5 py-2 rounded-full border border-brand-500 bg-brand-500 text-white font-semibold transition-all text-sm shadow-md" onclick="filterProjects('all', this)">All</button>
-                <button class="filter-btn px-5 py-2 rounded-full border border-slate-200 bg-white text-slate-500 hover:border-brand-500 hover:text-brand-500 font-semibold transition-all text-sm" onclick="filterProjects('casestudy', this)">Case Studies</button>
-                <button class="filter-btn px-5 py-2 rounded-full border border-slate-200 bg-white text-slate-500 hover:border-brand-500 hover:text-brand-500 font-semibold transition-all text-sm" onclick="filterProjects('automation', this)">Automation</button>
-                <button class="filter-btn px-5 py-2 rounded-full border border-slate-200 bg-white text-slate-500 hover:border-brand-500 hover:text-brand-500 font-semibold transition-all text-sm" onclick="filterProjects('seo', this)">SEO</button>
-                <button class="filter-btn px-5 py-2 rounded-full border border-slate-200 bg-white text-slate-500 hover:border-brand-500 hover:text-brand-500 font-semibold transition-all text-sm" onclick="filterProjects('content', this)">Content</button>
-            </div>
+<section class="section section--night statement" aria-labelledby="st-h">
+  <div class="wrap statement__grid">
+    <div class="statement__photo" data-reveal><img src="assets/img/li/7478635591723761664-0.jpg" alt="The Voice of the Mission Award trophy held up outside the OmSpace office" loading="lazy" data-parallax></div>
+    <div>
+      <p class="kicker" style="color:#8EA0FF" data-reveal>Voice of the Mission Award, OMSPACE EMERGENCE 6.0</p>
+      <h2 id="st-h" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Recognition</h2>
+      <blockquote data-reveal>&ldquo;A voice is only as strong as <span class="hl">the team behind it.</span>&rdquo;</blockquote>
+      <cite data-reveal>From my post accepting the award for leading OmSpace&rsquo;s 9-person marketing team.</cite>
+      <div class="awards">
+        <div class="award" data-reveal><b>Employee of the Month</b><span>OmSpace, February 2026</span></div>
+        <div class="award" data-reveal><b>McKinsey.org Forward</b><span>Selected for the 2026 programme</span></div>
+        <div class="award" data-reveal><b>Mentor on Unstop</b><span>Business and management</span></div>
+        <div class="award" data-reveal><b>Session host, Tutedude</b><span>102 learners live in one night</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<section class="section" aria-labelledby="li-h">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="li-h" data-split>I write about the work, in public.</h2>
+      <div data-reveal><p class="lede" style="margin-bottom:20px">72 LinkedIn posts so far: campaign breakdowns, playbooks and the occasional opinion. My most-read one reached 39.5K people.</p><a class="link" href="linkedin.html">Read all 72 posts &rarr;</a></div>
+    </div>
+    <div class="counts" data-inview style="margin-bottom:56px">
+      <div><span class="num" data-count="72">72</span><p>posts since December 2024</p></div>
+      <div><span class="num" data-count="3980">3,980</span><p>followers on LinkedIn</p></div>
+      <div><span class="num" data-count="39.5" data-dec="1" data-suf="K">39.5K</span><p>impressions on my most-read post</p></div>
+      <div><span class="num" data-count="13">13</span><p>certifications shared along the way</p></div>
+    </div>
+    <div class="posts" data-reveal><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7478658753907658752/" target="_blank" rel="noopener" data-cat="work">
+  <div class="post__media"><img src="assets/img/li/7478658753907658752-0.jpg" alt="" loading="lazy" decoding="async"></div>
+  <div class="post__body">
+    <div class="post__top"><span class="post__cat" data-cat="work">Campaigns & builds</span><time datetime="2026-07-03">Jul 2026</time></div>
+    <h3>Zero ad spend. 460K+ eyes on the mission.</h3>
+    <p>Over the last two months, we spearheaded a multi-platform content sprint for Omspace Rocket &amp; Exploration. By syncing our organic social strategies with technical SEO, we didn’t just chase vanity metrics we drove active intent. Here is a snapshot of what happens when you let algorithmic discovery do the heavy lifting: </p>
+    <div class="post__stats"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>399 views</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 10v11M3 10h4l4-7a2.5 2.5 0 0 1 3 2.5V9h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18 21H7"/></svg>6</span><span style="margin-left:auto">Read on LinkedIn</span></div>
+  </div>
+</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7457367377261776897/" target="_blank" rel="noopener" data-cat="work">
+  <div class="post__media"><img src="assets/img/li/7457367377261776897-0.jpg" alt="" loading="lazy" decoding="async"></div>
+  <div class="post__body">
+    <div class="post__top"><span class="post__cat" data-cat="work">Campaigns & builds</span><time datetime="2026-05-05">May 2026</time></div>
+    <h3>I recently ran a 5-day micro-budget test campaign on Meta Ads, and the data it yielded was incredibly revealing.</h3>
+    <p>Here is what ₹493 (Total Ad Spend) generated: - 48,700+ Impressions (43.8k Reach) - 415 Link Clicks - 209 Landing Page Views - ₹2.36 Cost Per Landing Page View (CPA) The demographic breakdown was particularly insightful: While the algorithm favored pushing the ad to Men (68% of reach), the data indicated that Women wer</p>
+    <div class="post__stats"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>423 views</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 10v11M3 10h4l4-7a2.5 2.5 0 0 1 3 2.5V9h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18 21H7"/></svg>15</span><span style="margin-left:auto">Read on LinkedIn</span></div>
+  </div>
+</a><a class="post" href="https://www.linkedin.com/feed/update/urn:li:activity:7381000848589451264/" target="_blank" rel="noopener" data-cat="work">
+  <div class="post__media"><img src="assets/img/li/7381000848589451264-0.jpg" alt="" loading="lazy" decoding="async"></div>
+  <div class="post__body">
+    <div class="post__top"><span class="post__cat" data-cat="work">Campaigns & builds</span><time datetime="2025-10-06">Oct 2025</time></div>
+    <h3>Thrilled to share a comprehensive marketing and sales automation system I designed and implemented to solve critical business challenges: manual data entry, slow lead response times, and inconsistent customer onboarding.</h3>
+    <p>Previously, processes like lead logging, sending welcome emails, and scheduling calls were done manually making them time-consuming, prone to error, and inefficient. To solve this, I built an end-to-end, multi-channel automation powerhouse using Pabbly Connect. When a customer makes a payment via Razorpay, the system n</p>
+    <div class="post__stats"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>575 views</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 10v11M3 10h4l4-7a2.5 2.5 0 0 1 3 2.5V9h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18 21H7"/></svg>21</span><span style="margin-left:auto">Read on LinkedIn</span></div>
+  </div>
+</a></div>
+  </div>
+</section>
 
-                <!-- JULY 2026 CASE STUDY (UPDATED TO REMOVE GAPS) -->
-                <div class="project-card casestudy content seo col-span-1 md:col-span-2 lg:col-span-3 bg-white rounded-3xl p-6 md:p-10 border border-slate-200 shadow-sm card-hover mb-6" data-aos="fade-up">
-                    <div class="flex flex-col lg:flex-row gap-8 lg:gap-10 items-stretch">
-                        <!-- Left Content -->
-                        <div class="lg:w-1/3 flex flex-col justify-between">
-                            <div>
-                                <div class="inline-block px-3 py-1 bg-teal-50 text-teal-900 border border-teal-200 rounded-full text-xs font-semibold uppercase tracking-wider mb-4">
-                                    July 2026 Sprint
-                                </div>
-                                <h3 class="text-2xl md:text-3xl font-display font-bold text-brand-dark mb-3">202K+ Organic Ecosystem Growth</h3>
-                                <p class="text-slate-600 leading-relaxed mb-6 text-sm">
-                                    Driven strictly with <strong class="text-brand-dark">0% ad spend</strong> across LinkedIn and Instagram. Focused on capturing high-intent B2B audiences (Engineering & BizDev) while scaling content distribution.
-                                </p>
-                            </div>
-
-                            <div class="space-y-3">
-                                <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
-                                    <span class="text-xs md:text-sm font-medium text-slate-500">Instagram Organic Views</span>
-                                    <span class="text-base font-bold text-brand-dark">111.8K</span>
-                                </div>
-                                <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
-                                    <span class="text-xs md:text-sm font-medium text-slate-500">LinkedIn Impressions</span>
-                                    <span class="text-base font-bold text-brand-500">90.9K</span>
-                                </div>
-                                <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
-                                    <span class="text-xs md:text-sm font-medium text-slate-500">LinkedIn Reactions</span>
-                                    <span class="text-base font-bold text-brand-dark">1,347</span>
-                                </div>
-                                <div class="flex items-center justify-between pb-1">
-                                    <span class="text-xs md:text-sm font-medium text-slate-500">New Organic Followers</span>
-                                    <span class="text-base font-bold text-emerald-600">+680</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Right Visuals (Tighter Grid) -->
-                        <div class="lg:w-2/3 bg-slate-50 rounded-2xl p-5 md:p-6 border border-slate-100">
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 h-full">
-                                
-                                <!-- Chart: LinkedIn Demographics -->
-                                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between h-full">
-                                    <div>
-                                        <div class="flex items-center justify-between mb-3">
-                                            <h5 class="text-xs md:text-sm font-semibold text-slate-700">LinkedIn Visitor Demographics</h5>
-                                            <span class="text-[10px] bg-blue-50 text-blue-600 font-bold px-2 py-0.5 rounded">B2B Intent</span>
-                                        </div>
-                                        <div class="relative h-48">
-                                            <canvas id="julyDemoChart"></canvas>
-                                        </div>
-                                    </div>
-                                    <p class="text-xs text-slate-500 mt-3 leading-relaxed border-t border-slate-100 pt-2.5">
-                                        <strong class="text-brand-dark">21.5% Engineering & 9.7% BizDev</strong> composed the majority of total inbound site/profile traffic.
-                                    </p>
-                                </div>
-
-                                <!-- IG & LinkedIn Cards -->
-                                <div class="flex flex-col gap-4 justify-between">
-                                    <!-- Instagram Stat Card -->
-                                    <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex-1 flex flex-col justify-between">
-                                        <div>
-                                            <div class="flex items-center justify-between mb-2">
-                                                <span class="text-xs font-semibold text-slate-500 uppercase">Instagram Reach</span>
-                                                <i class="fa-brands fa-instagram text-pink-500 text-lg"></i>
-                                            </div>
-                                            <div class="flex items-baseline gap-2">
-                                                <h4 class="text-2xl font-bold font-display text-brand-dark">111,886</h4>
-                                                <span class="text-xs font-bold text-emerald-600">100% Organic</span>
-                                            </div>
-                                        </div>
-                                        <div class="mt-3">
-                                            <div class="flex justify-between text-[11px] font-medium text-slate-500 mb-1">
-                                                <span>Posts (71.8%)</span>
-                                                <span>Reels (17.2%)</span>
-                                            </div>
-                                            <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden flex">
-                                                <div class="bg-pink-500 h-full" style="width: 71.8%"></div>
-                                                <div class="bg-purple-500 h-full" style="width: 17.2%"></div>
-                                                <div class="bg-indigo-300 h-full" style="width: 11.0%"></div>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- LinkedIn Stat Card -->
-                                    <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex-1 flex flex-col justify-between">
-                                        <div>
-                                            <div class="flex items-center justify-between mb-2">
-                                                <span class="text-xs font-semibold text-slate-500 uppercase">LinkedIn Content</span>
-                                                <i class="fa-brands fa-linkedin text-blue-600 text-lg"></i>
-                                            </div>
-                                            <div class="flex items-baseline gap-2">
-                                                <h4 class="text-2xl font-bold font-display text-brand-dark">90,913</h4>
-                                                <span class="text-xs font-bold text-emerald-600"><i class="fa-solid fa-arrow-up text-[10px]"></i> 1.7% YoY</span>
-                                            </div>
-                                        </div>
-                                        <p class="text-xs text-slate-500 mt-2">
-                                            <i class="fa-solid fa-retweet text-slate-400 mr-1"></i> 9 Reposts (<span class="text-emerald-600 font-semibold">+50% increase</span>)
-                                        </p>
-                                    </div>
-                                </div>
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- June 2026 Case Study -->
-                <div class="project-card casestudy content seo col-span-1 md:col-span-2 lg:col-span-3 bg-white rounded-3xl p-6 md:p-10 border border-slate-200 shadow-sm card-hover mb-6" data-aos="fade-up">
-                    <div class="flex flex-col lg:flex-row gap-8 lg:gap-10 items-stretch">
-                        <div class="lg:w-1/3 flex flex-col justify-between">
-                            <div>
-                                <div class="inline-block px-3 py-1 bg-brand-50 text-brand-900 border border-brand-100 rounded-full text-xs font-semibold uppercase tracking-wider mb-4">
-                                    June 2026 Sprint
-                                </div>
-                                <h3 class="text-2xl md:text-3xl font-display font-bold text-brand-dark mb-3">Omnichannel Viral Growth</h3>
-                                <p class="text-slate-600 leading-relaxed mb-6 text-sm">
-                                    Scaled brand presence through an organic, zero-ad-spend strategy. By leveraging algorithm discovery and technical content structuring, we achieved massive top-of-funnel reach that actively converted into intent.
-                                </p>
-                            </div>
-                            
-                            <div class="space-y-3">
-                                <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
-                                    <span class="text-xs md:text-sm font-medium text-slate-500">Total IG Views</span>
-                                    <span class="text-base font-bold text-brand-dark">269.9K</span>
-                                </div>
-                                <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
-                                    <span class="text-xs md:text-sm font-medium text-slate-500">External Link Taps</span>
-                                    <span class="text-base font-bold text-brand-500">+320%</span>
-                                </div>
-                                <div class="flex items-center justify-between pb-1">
-                                    <span class="text-xs md:text-sm font-medium text-slate-500">LinkedIn Organic</span>
-                                    <span class="text-base font-bold text-brand-dark">87.5K</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="lg:w-2/3 bg-slate-50 rounded-2xl p-5 md:p-6 border border-slate-100">
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 h-full">
-                                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between h-full">
-                                    <div>
-                                        <h5 class="text-xs md:text-sm font-semibold text-slate-700 mb-3">Audience Expansion</h5>
-                                        <div class="relative h-44">
-                                            <canvas id="newReachChart"></canvas>
-                                        </div>
-                                    </div>
-                                    <p class="text-xs text-slate-500 mt-3 leading-relaxed border-t border-slate-100 pt-2.5">
-                                        <strong class="text-brand-dark">72% of views</strong> originated from algorithmic discovery, penetrating non-follower segments.
-                                    </p>
-                                </div>
-
-                                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-center items-center text-center h-full">
-                                    <div class="w-14 h-14 bg-[#0A66C2]/10 rounded-full flex items-center justify-center mb-3">
-                                        <i class="fa-brands fa-linkedin-in text-xl text-[#0A66C2]"></i>
-                                    </div>
-                                    <h4 class="text-2xl font-display font-bold text-brand-dark mb-1">87,511</h4>
-                                    <p class="text-xs font-medium text-slate-500 uppercase tracking-wide mb-3">Organic Impressions</p>
-                                    <div class="w-full bg-slate-50 rounded-lg p-3 text-xs text-slate-600 text-left border border-slate-100">
-                                        <i class="fa-solid fa-lightbulb text-yellow-500 mr-1"></i> B2B engagement spiked with 1,565 active reactions and zero sponsored spend.
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- May 2026 Case Study -->
-                <div class="project-card casestudy content seo col-span-1 md:col-span-2 lg:col-span-3 bg-white rounded-3xl p-6 md:p-10 border border-slate-200 shadow-sm card-hover mb-6" data-aos="fade-up">
-                    <div class="flex flex-col lg:flex-row gap-8 lg:gap-10 items-stretch">
-                        <div class="lg:w-1/3 flex flex-col justify-center">
-                            <div class="inline-block px-3 py-1 bg-slate-100 text-slate-700 border border-slate-200 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 w-max">
-                                May 2026 Performance
-                            </div>
-                            <h3 class="text-2xl md:text-3xl font-display font-bold text-brand-dark mb-3">460K+ Ecosystem Reach</h3>
-                            <p class="text-slate-600 text-sm leading-relaxed">
-                                Spearheaded a 30-day multi-platform content sprint for OmSpace Rocket & Exploration. By synchronizing organic social strategies across platforms with technical SEO, we achieved exponential brand visibility, accelerated community growth, and a 54% surge in website traffic.
-                            </p>
-                        </div>
-                        
-                        <div class="lg:w-2/3 grid grid-cols-2 gap-4">
-                            <div class="bg-pink-50 border border-pink-100 p-5 rounded-2xl flex flex-col justify-center">
-                                <i class="fa-brands fa-instagram text-pink-500 mb-2 text-xl"></i>
-                                <div class="text-2xl font-bold font-display text-brand-dark mb-1">316K+</div>
-                                <div class="text-xs text-slate-500 font-medium">Total Video Views</div>
-                                <div class="text-xs text-pink-600 mt-2 font-semibold"><i class="fa-solid fa-arrow-trend-up"></i> 1,691 New Followers</div>
-                            </div>
-
-                            <div class="bg-blue-50 border border-blue-100 p-5 rounded-2xl flex flex-col justify-center">
-                                <i class="fa-brands fa-linkedin text-blue-600 mb-2 text-xl"></i>
-                                <div class="text-2xl font-bold font-display text-brand-dark mb-1">108K+</div>
-                                <div class="text-xs text-slate-500 font-medium">Post Impressions</div>
-                                <div class="text-xs text-blue-600 mt-2 font-semibold"><i class="fa-solid fa-arrow-trend-up"></i> +241% Growth YoY</div>
-                            </div>
-
-                            <div class="bg-slate-50 border border-slate-200 p-5 rounded-2xl flex flex-col justify-center">
-                                <i class="fa-brands fa-x-twitter text-slate-800 mb-2 text-xl"></i>
-                                <div class="text-2xl font-bold font-display text-brand-dark mb-1">36K+</div>
-                                <div class="text-xs text-slate-500 font-medium">Organic Impressions</div>
-                                <div class="text-xs text-slate-600 mt-2 font-semibold">Consistent Viral Reach</div>
-                            </div>
-
-                            <div class="bg-brand-50 border border-brand-100 p-5 rounded-2xl flex flex-col justify-center">
-                                <i class="fa-solid fa-globe text-brand-500 mb-2 text-xl"></i>
-                                <div class="text-2xl font-bold font-display text-brand-dark mb-1">2.3K+</div>
-                                <div class="text-xs text-slate-500 font-medium">Site Sessions</div>
-                                <div class="text-xs text-brand-600 mt-2 font-semibold"><i class="fa-solid fa-arrow-trend-up"></i> 858+ AI Queries</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Regular Projects -->
-                <a href="https://www.linkedin.com/posts/biswajeet-marketing_datavisualization-powerbi-businessintelligence-activity-7406980680095744000-P3KG" target="_blank" rel="noopener noreferrer" class="project-card automation block bg-white rounded-2xl p-6 border border-slate-200 card-hover group" data-aos="fade-up">
-                    <div class="h-48 w-full bg-slate-100 rounded-xl mb-6 overflow-hidden relative border border-slate-100">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Power BI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="flex gap-2 mb-3">
-                        <span class="px-2 py-1 bg-brand-50 text-brand-700 rounded text-[10px] font-bold uppercase tracking-wide">Power BI</span>
-                        <span class="px-2 py-1 bg-slate-100 text-slate-600 rounded text-[10px] font-bold uppercase tracking-wide">Data</span>
-                    </div>
-                    <h3 class="text-lg font-bold font-display text-brand-dark mb-2">Lead Analytics Dashboard</h3>
-                    <p class="text-slate-500 text-sm leading-relaxed">Transformed raw education vertical data into interactive visuals, identifying key audience segments and geographical demand trends.</p>
-                </a>
-
-                <a href="https://www.linkedin.com/posts/biswajeet-marketing_marketingautomation-pabblyconnect-zohocrm-activity-7381000848589451264-OZ5V" target="_blank" rel="noopener noreferrer" class="project-card automation block bg-white rounded-2xl p-6 border border-slate-200 card-hover group" data-aos="fade-up" data-aos-delay="100">
-                    <div class="h-48 w-full bg-slate-100 rounded-xl mb-6 overflow-hidden relative border border-slate-100">
-                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Automation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="flex gap-2 mb-3">
-                        <span class="px-2 py-1 bg-purple-50 text-purple-700 rounded text-[10px] font-bold uppercase tracking-wide">Pabbly</span>
-                        <span class="px-2 py-1 bg-slate-100 text-slate-600 rounded text-[10px] font-bold uppercase tracking-wide">Zoho CRM</span>
-                    </div>
-                    <h3 class="text-lg font-bold font-display text-brand-dark mb-2">Marketing Automation Flow</h3>
-                    <p class="text-slate-500 text-sm leading-relaxed">Streamlined lead management and sales processes using multi-step automated workflows to eliminate manual data entry.</p>
-                </a>
-
-                <a href="https://www.linkedin.com/posts/biswajeet-marketing_digitalmarketing-googlemybusiness-localseo-activity-7314855110101123073-ywIx" target="_blank" rel="noopener noreferrer" class="project-card seo block bg-white rounded-2xl p-6 border border-slate-200 card-hover group" data-aos="fade-up" data-aos-delay="200">
-                    <div class="h-48 w-full bg-slate-100 rounded-xl mb-6 overflow-hidden relative border border-slate-100">
-                        <img src="https://images.unsplash.com/photo-1569025690938-a00729c9e1f9?auto=format&fit=crop&w=800&q=80" alt="SEO" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="flex gap-2 mb-3">
-                        <span class="px-2 py-1 bg-amber-50 text-amber-700 rounded text-[10px] font-bold uppercase tracking-wide">Local SEO</span>
-                        <span class="px-2 py-1 bg-slate-100 text-slate-600 rounded text-[10px] font-bold uppercase tracking-wide">GMB</span>
-                    </div>
-                    <h3 class="text-lg font-bold font-display text-brand-dark mb-2">Google My Business SEO</h3>
-                    <p class="text-slate-500 text-sm leading-relaxed">Optimized GMB profiles and implemented local search strategies to dramatically improve client visibility and foot traffic.</p>
-                </a>
-
-                <a href="https://www.linkedin.com/company/zeepty/posts/?feedView=all" target="_blank" rel="noopener noreferrer" class="project-card content block bg-white rounded-2xl p-6 border border-slate-200 card-hover group" data-aos="fade-up">
-                    <div class="h-48 w-full bg-slate-100 rounded-xl mb-6 overflow-hidden relative border border-slate-100">
-                        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=80" alt="Social Media" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="flex gap-2 mb-3">
-                        <span class="px-2 py-1 bg-blue-50 text-blue-700 rounded text-[10px] font-bold uppercase tracking-wide">Social Media</span>
-                    </div>
-                    <h3 class="text-lg font-bold font-display text-brand-dark mb-2">Zeepty Social Growth</h3>
-                    <p class="text-slate-500 text-sm leading-relaxed">Achieved 40% increase in brand mentions and generated 100+ qualified leads through targeted organic campaigns.</p>
-                </a>
-
-                <a href="https://peerfives.com/gratitude-journal/" target="_blank" rel="noopener noreferrer" class="project-card content block bg-white rounded-2xl p-6 border border-slate-200 card-hover group" data-aos="fade-up" data-aos-delay="100">
-                    <div class="h-48 w-full bg-slate-100 rounded-xl mb-6 overflow-hidden relative border border-slate-100">
-                        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="Content" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="flex gap-2 mb-3">
-                        <span class="px-2 py-1 bg-indigo-50 text-indigo-700 rounded text-[10px] font-bold uppercase tracking-wide">Blogging</span>
-                    </div>
-                    <h3 class="text-lg font-bold font-display text-brand-dark mb-2">Peerfives Content Strategy</h3>
-                    <p class="text-slate-500 text-sm leading-relaxed">Developed and executed a blog strategy focused on user engagement, leading to a 25% increase in site retention.</p>
-                </a>
-
-                <a href="https://biswajeet-stack.github.io/Pehchan-/" target="_blank" rel="noopener noreferrer" class="project-card seo content block bg-white rounded-2xl p-6 border border-slate-200 card-hover group" data-aos="fade-up" data-aos-delay="200">
-                    <div class="h-48 w-full bg-slate-100 rounded-xl mb-6 overflow-hidden relative border border-slate-100">
-                        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=800&q=80" alt="Branding" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="flex gap-2 mb-3">
-                        <span class="px-2 py-1 bg-rose-50 text-rose-700 rounded text-[10px] font-bold uppercase tracking-wide">Branding</span>
-                        <span class="px-2 py-1 bg-slate-100 text-slate-600 rounded text-[10px] font-bold uppercase tracking-wide">Web</span>
-                    </div>
-                    <h3 class="text-lg font-bold font-display text-brand-dark mb-2">PehchanPlus Brand</h3>
-                    <p class="text-slate-500 text-sm leading-relaxed">Created a personal digital marketing agency brand providing comprehensive SEO and SEM solutions for small businesses.</p>
-                </a>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="experience" class="py-24 bg-slate-50 border-t border-slate-200">
-        <div class="max-w-4xl mx-auto px-6">
-            <div class="mb-16 text-center md:text-left" data-aos="fade-up">
-                <h2 class="text-3xl md:text-4xl font-display font-bold text-brand-dark mb-4">Work Experience</h2>
-                <p class="text-slate-500 text-lg">My trajectory in digital strategy and execution.</p>
-            </div>
-
-            <div class="relative timeline-line space-y-12">
-                <div class="relative pl-14" data-aos="fade-up">
-                    <div class="absolute left-0 top-1 w-12 h-12 bg-white border border-slate-200 shadow-sm rounded-full flex items-center justify-center z-10 text-brand-500">
-                        <i class="fa-solid fa-rocket"></i>
-                    </div>
-                    <div class="group bg-white p-6 rounded-2xl border border-slate-200 shadow-sm card-hover">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold font-display text-brand-dark group-hover:text-brand-500 transition-colors">Digital Marketing Specialist</h3>
-                            <span class="text-xs text-brand-500 font-semibold bg-brand-50 px-3 py-1 rounded-full mt-2 sm:mt-0">Sep 2025 - Present</span>
-                        </div>
-                        <p class="text-slate-700 font-medium mb-4">Om Space Rocket and Exploration</p>
-                        <ul class="space-y-2 text-slate-500 text-sm leading-relaxed">
-                            <li>• Designed and deployed 20+ automated workflows using Pabbly and AiSensy (80% deployment rate).</li>
-                            <li>• Implemented Razorpay Webhook & Zoho CRM flow for real-time lead generation.</li>
-                            <li>• Developed Power BI dashboards for segmented reporting (state-wise, age-based).</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="relative pl-14" data-aos="fade-up">
-                    <div class="absolute left-0 top-1 w-12 h-12 bg-white border border-slate-200 shadow-sm rounded-full flex items-center justify-center z-10 text-purple-500">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <div class="group bg-white p-6 rounded-2xl border border-slate-200 shadow-sm card-hover">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold font-display text-brand-dark group-hover:text-purple-600 transition-colors">Digital Marketing Intern</h3>
-                            <span class="text-xs text-slate-500 font-semibold bg-slate-100 px-3 py-1 rounded-full mt-2 sm:mt-0">Jun 2025 - Sep 2025</span>
-                        </div>
-                        <p class="text-slate-700 font-medium mb-4">SOLVATIVE</p>
-                        <ul class="space-y-2 text-slate-500 text-sm leading-relaxed">
-                            <li>• Managed content for LinkedIn, Instagram & Bluesky; updated websites using Storyblok CMS.</li>
-                            <li>• Created automated cold emailing workflows using n8n for lead generation.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="relative pl-14" data-aos="fade-up">
-                    <div class="absolute left-0 top-1 w-12 h-12 bg-white border border-slate-200 shadow-sm rounded-full flex items-center justify-center z-10 text-blue-500">
-                        <i class="fa-solid fa-hashtag"></i>
-                    </div>
-                    <div class="group bg-white p-6 rounded-2xl border border-slate-200 shadow-sm card-hover">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold font-display text-brand-dark group-hover:text-blue-600 transition-colors">Digital Marketing Intern</h3>
-                            <span class="text-xs text-slate-500 font-semibold bg-slate-100 px-3 py-1 rounded-full mt-2 sm:mt-0">Mar 2025 - Jun 2025</span>
-                        </div>
-                        <p class="text-slate-700 font-medium mb-4">Zeepty</p>
-                        <ul class="space-y-2 text-slate-500 text-sm leading-relaxed">
-                            <li>• Boosted social interactions by 30% and organic traffic by 12%.</li>
-                            <li>• Generated 15+ qualified leads/month; authored high-engagement blogs for Gen Z.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="relative pl-14" data-aos="fade-up">
-                    <div class="absolute left-0 top-1 w-12 h-12 bg-white border border-slate-200 shadow-sm rounded-full flex items-center justify-center z-10 text-slate-500">
-                        <i class="fa-solid fa-clock-rotate-left"></i>
-                    </div>
-                    <div class="group bg-white p-6 rounded-2xl border border-slate-200 shadow-sm card-hover">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold font-display text-brand-dark">Early Roles</h3>
-                            <span class="text-xs text-slate-500 font-semibold bg-slate-100 px-3 py-1 rounded-full mt-2 sm:mt-0">2023 - 2025</span>
-                        </div>
-                        <p class="text-slate-700 font-medium mb-4">Olcademy, Stellar8Labs & VR Academy</p>
-                        <ul class="space-y-2 text-slate-500 text-sm leading-relaxed">
-                            <li>• <strong class="text-gray-300">Olcademy:</strong> SEO optimization (Score 70+); developed Gen Z blog strategies.</li>
-                            <li>• <strong class="text-gray-300">Stellar8Labs:</strong> Fixed 15+ technical SEO issues; grew LinkedIn followers by 15%.</li>
-                            <li>• <strong class="text-gray-300">VR Academy:</strong> High School Teacher achieving 100% pass rate.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="education" class="py-24 bg-white border-t border-slate-200">
-        <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-3xl md:text-4xl font-display font-bold text-brand-dark mb-12 text-center md:text-left" data-aos="fade-up">Education</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm card-hover" data-aos="fade-up">
-                    <div class="flex justify-between items-start mb-4">
-                        <h3 class="text-xl font-bold font-display text-brand-dark">MBA in International Business</h3>
-                        <span class="px-3 py-1 bg-brand-50 text-brand-700 rounded-md text-xs font-semibold shrink-0">2024 - Present</span>
-                    </div>
-                    <p class="text-slate-600 font-medium">Lovely Professional University</p>
-                    <p class="text-slate-500 text-sm mt-2 flex items-center gap-2">
-                        <i class="fa-solid fa-building-columns text-slate-400"></i> Mittal School of Business (2026 Batch)
-                    </p>
-                </div>
-                
-                <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm card-hover" data-aos="fade-up" data-aos-delay="100">
-                    <div class="flex justify-between items-start mb-4">
-                        <h3 class="text-xl font-bold font-display text-brand-dark">B.Sc. Zoology Honors</h3>
-                        <span class="px-3 py-1 bg-slate-100 text-slate-600 rounded-md text-xs font-semibold shrink-0">2020 - 2023</span>
-                    </div>
-                    <p class="text-slate-600 font-medium">Jupiter Degree College</p>
-                    <div class="text-slate-500 text-sm mt-2 flex justify-between items-center">
-                        <span class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-slate-400"></i> Bhubaneswar</span>
-                        <span class="font-bold text-brand-600 bg-brand-50 border border-brand-100 px-2 py-1 rounded">CGPA: 8.99</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="certifications" class="py-24 bg-slate-50 border-t border-slate-200">
-        <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-3xl md:text-4xl font-display font-bold text-brand-dark mb-12 text-center md:text-left" data-aos="fade-up">Licenses & Certifications</h2>
-            
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="p-5 border border-slate-200 rounded-xl bg-white flex items-center gap-4 card-hover shadow-sm" data-aos="fade-up">
-                    <div class="w-12 h-12 rounded-full bg-brand-50 flex items-center justify-center text-brand-500 shrink-0">
-                        <i class="fa-solid fa-chart-line text-lg"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-bold font-display text-brand-dark leading-tight">Google Analytics 4 (2025)</h4>
-                        <p class="text-xs text-slate-500 mt-1">Udemy</p>
-                    </div>
-                </div>
-                
-                <div class="p-5 border border-slate-200 rounded-xl bg-white flex items-center gap-4 card-hover shadow-sm" data-aos="fade-up" data-aos-delay="50">
-                    <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-blue-600 shrink-0">
-                        <i class="fa-brands fa-google text-lg"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-bold font-display text-brand-dark leading-tight">Digital Marketing & E-com</h4>
-                        <p class="text-xs text-slate-500 mt-1">Coursera</p>
-                    </div>
-                </div>
-                
-                <div class="p-5 border border-slate-200 rounded-xl bg-white flex items-center gap-4 card-hover shadow-sm" data-aos="fade-up" data-aos-delay="100">
-                    <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-blue-600 shrink-0">
-                        <i class="fa-brands fa-google text-lg"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-bold font-display text-brand-dark leading-tight">Data Analytics</h4>
-                        <p class="text-xs text-slate-500 mt-1">Coursera</p>
-                    </div>
-                </div>
-                
-                <div class="p-5 border border-slate-200 rounded-xl bg-white flex items-center gap-4 card-hover shadow-sm" data-aos="fade-up">
-                    <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-blue-600 shrink-0">
-                        <i class="fa-brands fa-google text-lg"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-bold font-display text-brand-dark leading-tight">Google AI Essentials</h4>
-                        <p class="text-xs text-slate-500 mt-1">Coursera</p>
-                    </div>
-                </div>
-                
-                <div class="p-5 border border-slate-200 rounded-xl bg-white flex items-center gap-4 card-hover shadow-sm" data-aos="fade-up" data-aos-delay="50">
-                    <div class="w-12 h-12 rounded-full bg-orange-50 flex items-center justify-center text-orange-500 shrink-0">
-                        <i class="fa-solid fa-bullhorn text-lg"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-bold font-display text-brand-dark leading-tight">PPC Fundamentals</h4>
-                        <p class="text-xs text-slate-500 mt-1">Semrush</p>
-                    </div>
-                </div>
-                
-                <div class="p-5 border border-slate-200 rounded-xl bg-white flex items-center gap-4 card-hover shadow-sm" data-aos="fade-up" data-aos-delay="100">
-                    <div class="w-12 h-12 rounded-full bg-orange-50 flex items-center justify-center text-orange-500 shrink-0">
-                        <i class="fa-solid fa-globe text-lg"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-bold font-display text-brand-dark leading-tight">International SEO</h4>
-                        <p class="text-xs text-slate-500 mt-1">Semrush</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer class="py-16 bg-brand-dark text-slate-400 text-center border-t-4 border-brand-500 relative overflow-hidden">
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[40%] h-[100px] bg-brand-500 filter blur-[100px] opacity-20 pointer-events-none"></div>
-        <div class="max-w-7xl mx-auto px-6 flex flex-col items-center relative z-10">
-            <h2 class="text-3xl font-display font-bold text-white mb-6">Let's build something exceptional.</h2>
-            <p class="mb-10 text-slate-400 max-w-lg text-sm">Looking to scale your brand's digital presence? Let's talk about automation, data, and growth.</p>
-            <div class="flex gap-4 mb-12">
-                <a href="mailto:biswajeetkumarp@gmail.com" class="bg-brand-500 text-white px-8 py-3.5 rounded-lg font-medium hover:bg-teal-400 transition-colors shadow-lg shadow-brand-500/20 flex items-center gap-2">
-                    <i class="fa-solid fa-envelope"></i> Email Me
-                </a>
-                <a href="https://www.linkedin.com/in/biswajeet-marketing" target="_blank" rel="noopener noreferrer" class="bg-slate-800 text-white px-8 py-3.5 rounded-lg font-medium hover:bg-slate-700 transition-colors flex items-center gap-2">
-                    <i class="fa-brands fa-linkedin-in"></i> LinkedIn
-                </a>
-            </div>
-            <div class="w-full max-w-sm h-px bg-slate-800 mb-8"></div>
-            <p class="text-sm">&copy; 2026 Biswajeet Parida. Designed with intent.</p>
-        </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <script>
-        window.addEventListener('scroll', () => {
-            const scrolled = window.scrollY;
-            document.documentElement.style.setProperty('--scroll', scrolled);
-        });
-
-        AOS.init({
-            once: true,
-            offset: 20,
-            duration: 800,
-            easing: 'ease-out-expo',
-        });
-
-        function filterProjects(category, btn) {
-            document.querySelectorAll('.filter-btn').forEach(b => {
-                b.classList.remove('active', 'bg-brand-500', 'text-white', 'border-brand-500', 'shadow-md');
-                b.classList.add('text-slate-500', 'border-slate-200', 'bg-white');
-            });
-            btn.classList.add('active', 'bg-brand-500', 'text-white', 'border-brand-500', 'shadow-md');
-            btn.classList.remove('text-slate-500', 'border-slate-200', 'bg-white');
-
-            const items = document.querySelectorAll('.project-card');
-            
-            items.forEach(item => {
-                item.style.opacity = '0';
-                item.style.transform = 'scale(0.95)';
-                
-                setTimeout(() => {
-                    if (category === 'all' || item.classList.contains(category)) {
-                        item.style.display = 'block';
-                        void item.offsetWidth; 
-                        item.style.opacity = '1';
-                        item.style.transform = 'scale(1)';
-                    } else {
-                        item.style.display = 'none';
-                    }
-                }, 300);
-            });
-        }
-
-        const menuBtn = document.getElementById('menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        document.querySelectorAll('#mobile-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
-
-        document.addEventListener("DOMContentLoaded", function() {
-            Chart.defaults.font.family = "'Inter', sans-serif";
-            Chart.defaults.color = '#64748b';
-
-            const ctxJulyDemo = document.getElementById('julyDemoChart');
-            if (ctxJulyDemo) {
-                new Chart(ctxJulyDemo, {
-                    type: 'bar',
-                    data: {
-                        labels: ['Engineering', 'Biz Dev', 'Operations', 'Research', 'Sales'],
-                        datasets: [{
-                            label: 'Visitor Percentage %',
-                            data: [21.5, 9.7, 8.4, 4.6, 4.4],
-                            backgroundColor: '#0A66C2',
-                            borderRadius: 4,
-                            barThickness: 10
-                        }]
-                    },
-                    options: {
-                        indexAxis: 'y',
-                        responsive: true,
-                        maintainAspectRatio: false,
-                        plugins: {
-                            legend: { display: false },
-                            tooltip: {
-                                callbacks: {
-                                    label: function(ctx) { return ctx.raw + '% of Total Traffic'; }
-                                }
-                            }
-                        },
-                        scales: {
-                            x: {
-                                grid: { display: false },
-                                border: { display: false },
-                                ticks: { callback: function(val) { return val + '%'; }, font: { size: 10 } }
-                            },
-                            y: {
-                                grid: { display: false },
-                                border: { display: false },
-                                ticks: { font: { size: 10 } }
-                            }
-                        }
-                    }
-                });
-            }
-
-            const ctxReach = document.getElementById('newReachChart');
-            if (ctxReach) {
-                new Chart(ctxReach, {
-                    type: 'bar',
-                    data: {
-                        labels: ['Views (269.9K)'],
-                        datasets: [
-                            {
-                                label: 'Non-Followers (Discovery)',
-                                data: [72],
-                                backgroundColor: '#14b8a6',
-                                borderRadius: 4,
-                                barPercentage: 0.6,
-                                categoryPercentage: 0.6
-                            },
-                            {
-                                label: 'Existing Followers',
-                                data: [28],
-                                backgroundColor: '#e2e8f0',
-                                borderRadius: 4,
-                                barPercentage: 0.6,
-                                categoryPercentage: 0.6
-                            }
-                        ]
-                    },
-                    options: {
-                        indexAxis: 'y',
-                        responsive: true,
-                        maintainAspectRatio: false,
-                        scales: {
-                            x: { 
-                                stacked: true, 
-                                max: 100, 
-                                grid: { display: false },
-                                border: { display: false },
-                                ticks: { callback: function(value) { return value + "%" } }
-                            },
-                            y: { stacked: true, grid: { display: false }, border: { display: false }, display: false }
-                        },
-                        plugins: {
-                            legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 8 } },
-                            tooltip: {
-                                callbacks: {
-                                    label: function(context) { return context.dataset.label + ': ' + context.parsed.x + '%'; }
-                                }
-                            }
-                        }
-                    }
-                });
-            }
-        });
-    </script>
+<section class="section section--white section--tight" aria-labelledby="b-h">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="b-h" data-split>I also build the pages.</h2>
+      <p class="lede" data-reveal>When a campaign needs an RSVP page, a quiz or a lead magnet by Friday, I ship it myself. All of these are live.</p>
+    </div>
+    <div class="worklist">
+      <a class="wrow" href="https://biswajeet-stack.github.io/RSVP_OMSPACE_EMREGENCE_6.0/" target="_blank" rel="noopener" data-reveal><span class="wrow__yr">Live</span><h3>Emergence 6.0 RSVP</h3><span class="wrow__what">Event RSVP page for OmSpace’s annual event.</span><span class="wrow__kpi"></span><span class="wrow__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a class="wrow" href="https://biswajeet-stack.github.io/OmSpace-Trivia-Game/" target="_blank" rel="noopener" data-reveal><span class="wrow__yr">Live</span><h3>OmSpace trivia game</h3><span class="wrow__what">A particle-backed space quiz for event booths.</span><span class="wrow__kpi"></span><span class="wrow__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a class="wrow" href="https://biswajeet-stack.github.io/22-immutable-laws-of-marketing-quiz/" target="_blank" rel="noopener" data-reveal><span class="wrow__yr">Live</span><h3>22 Laws of Marketing quiz</h3><span class="wrow__what">Live quiz for my Tutedude community sessions.</span><span class="wrow__kpi"></span><span class="wrow__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a class="wrow" href="https://biswajeet-stack.github.io/Marleting_Teardown_Project/" target="_blank" rel="noopener" data-reveal><span class="wrow__yr">Live</span><h3>Marketing teardown signup</h3><span class="wrow__what">Team signup that balances skill levels across teams.</span><span class="wrow__kpi"></span><span class="wrow__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a class="wrow" href="https://biswajeet-stack.github.io/landing_page/" target="_blank" rel="noopener" data-reveal><span class="wrow__yr">Live</span><h3>MSP growth guidebook page</h3><span class="wrow__what">Lead-capture landing page with a self-assessment, for InterBiz.</span><span class="wrow__kpi"></span><span class="wrow__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a><a class="wrow" href="https://biswajeet-stack.github.io/Signature-maker/" target="_blank" rel="noopener" data-reveal><span class="wrow__yr">Live</span><h3>Email signature generator</h3><span class="wrow__what">Brand-consistent signatures for the whole OmSpace team.</span><span class="wrow__kpi"></span><span class="wrow__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
+    </div>
+  </div>
+</section>
+</main>
+<section class="close" aria-labelledby="close-h">
+  <div class="wrap">
+    <h2 class="close__big" id="close-h"><a href="contact.html">Let&rsquo;s grow something.</a></h2>
+    <div class="close__row">
+      <p>Open to performance, growth and marketing-automation roles in Delhi NCR, Bengaluru or remote. I reply within a day.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn--light" href="mailto:biswajeetkumarp@gmail.com" data-magnetic>Email me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--line-light" href="https://drive.google.com/file/d/1xkI-SJkHXlzLqY5tJENBqVXJEDP6NQYG/view?usp=sharing" target="_blank" rel="noopener">Download résumé</a>
+      </div>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <span>© 2026 Biswajeet Kumar Parida. Built by hand, hosted on GitHub Pages.</span>
+      <nav aria-label="Footer">
+        <a href="https://www.linkedin.com/in/biswajeet-marketing" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/biswajeet-stack" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:biswajeetkumarp@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
