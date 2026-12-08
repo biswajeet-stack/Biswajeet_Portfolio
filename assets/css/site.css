@@ -753,3 +753,35 @@ main > section { position: relative; }
 .arena__result b.ok { color: var(--mint); }
 .arena__result b.no { color: var(--peach); }
 .arena__foot { margin-top: 18px; }
+
+/* ---------- Instagram reels ---------- */
+.reels { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 18px; align-items: start; }
+.reel { position: relative; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--line-2); background: #15122A; }
+.reel__cover {
+  position: relative; aspect-ratio: 9 / 15; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 22px;
+  background: radial-gradient(120% 80% at 100% 0%, rgba(199, 184, 255, .38), transparent 60%), radial-gradient(110% 80% at 0% 100%, rgba(255, 203, 168, .3), transparent 60%), linear-gradient(160deg, #241E46, #15122A);
+}
+.reel:nth-child(3n+2) .reel__cover { background: radial-gradient(120% 80% at 100% 0%, rgba(247, 178, 217, .36), transparent 60%), radial-gradient(110% 80% at 0% 100%, rgba(169, 212, 255, .28), transparent 60%), linear-gradient(160deg, #2A1C3E, #15122A); }
+.reel:nth-child(3n) .reel__cover { background: radial-gradient(120% 80% at 100% 0%, rgba(168, 235, 208, .3), transparent 60%), radial-gradient(110% 80% at 0% 100%, rgba(199, 184, 255, .32), transparent 60%), linear-gradient(160deg, #1B2340, #15122A); }
+.reel__acct { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; padding: 6px 12px 6px 8px; border-radius: 999px; background: rgba(255, 255, 255, .08); border: 1px solid var(--line); font-size: .84rem; font-weight: 550; color: var(--text-2); }
+.reel__mid h3 { font-size: clamp(1.35rem, 2vw, 1.7rem); margin-bottom: 14px; }
+.reel__stat { margin: 0 0 12px; color: var(--text-2); }
+.reel__stat .num { font-size: 2.4rem; line-height: 1; margin-right: 4px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.reel__tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.reel__tags span { font-size: .76rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, .08); color: var(--text-2); }
+.reel__play {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 13px 22px 13px 14px; border-radius: 999px; border: 0; cursor: pointer;
+  background: var(--grad); color: var(--on-pastel); font-weight: 650; font-size: 1rem;
+  box-shadow: 0 14px 34px -14px rgba(247, 178, 217, .7); transition: transform .35s var(--ease-spring), filter .25s;
+}
+.reel__play svg { width: 28px; height: 28px; padding: 6px; border-radius: 50%; background: rgba(23, 20, 44, .14); }
+.reel__play:hover { transform: scale(1.04); filter: brightness(1.06); }
+.reel__note { margin: -6px 0 0; font-size: .78rem; color: var(--muted); }
+.reel__note a { color: var(--text-2); white-space: nowrap; }
+.reel.is-loading .reel__play { opacity: .7; }
+.reel.is-loading .reel__play svg { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.reel__embed { position: absolute; inset: 0; overflow: auto; background: #fff; opacity: 0; transition: opacity .4s; }
+.reel__embed .instagram-media { margin: 0 !important; min-width: 0 !important; width: 100% !important; max-width: none !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+.reel.is-playing .reel__cover { display: none; }
+.reel.is-playing .reel__embed { position: relative; opacity: 1; }

@@ -301,4 +301,53 @@
     ring.style.strokeDasharray = c; ring.style.strokeDashoffset = c;
     new IntersectionObserver(([e], o) => { if (e.isIntersecting) { ring.style.strokeDashoffset = c * (1 - val / 100); o.disconnect(); } }, { threshold: .4 }).observe(g);
   });
+
+  /* ---------- Instagram reels: load Instagram's embed only when Play is pressed ---------- */
+  let igScript;
+  const loadIG = () => igScript || (igScript = new Promise((res, rej) => {
+    const sc = document.createElement('script');
+    sc.src = 'https://www.instagram.com/embed.js'; sc.async = true;
+    sc.onload = res; sc.onerror = rej;
+    document.body.appendChild(sc);
+  }));
+  $$('[data-reel]').forEach(card => {
+    const play = $('.reel__play', card);
+    play?.addEventListener('click', async () => {
+      const url = card.dataset.reel;
+      if (card.classList.contains('is-failed')) { window.open(url, '_blank', 'noopener'); return; }
+      card.classList.add('is-loading');
+      play.disabled = true;
+      const holder = document.createElement('div');
+      holder.className = 'reel__embed';
+      holder.innerHTML = `<blockquote class="instagram-media" data-instgrm-permalink="${url}?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"><a href="${url}" target="_blank" rel="noopener">View this reel on Instagram</a></blockquote>`;
+      card.appendChild(holder);
+      try {
+        await loadIG();
+        window.instgrm?.Embeds.process();
+        // Instagram swaps the blockquote for an iframe and sizes it once the post loads.
+        // Show it only when it has a real height; a private or deleted reel never gets one.
+        const started = Date.now();
+        const wait = setInterval(() => {
+          const f = $('iframe', holder);
+          if (f && f.offsetHeight > 150) {
+            clearInterval(wait);
+            card.classList.remove('is-loading'); card.classList.add('is-playing');
+          } else if (Date.now() - started > 12000) {
+            clearInterval(wait);
+            holder.remove();
+            card.classList.remove('is-loading'); card.classList.add('is-failed');
+            play.disabled = false;
+            play.lastChild.textContent = 'Watch on Instagram';
+          }
+        }, 150);
+      } catch {
+        card.classList.remove('is-loading');
+        holder.remove();
+        window.open(url, '_blank', 'noopener');
+        play.disabled = false;
+      }
+      window.Quest?.award('reel');
+      if (hasGSAP && window.ScrollTrigger) setTimeout(() => ScrollTrigger.refresh(), 1500);
+    });
+  });
 })();

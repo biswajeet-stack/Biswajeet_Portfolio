@@ -1,5 +1,6 @@
 import { SITE, arrow, ext, esc } from '../layout.mjs';
-import { postCard, caseCard, icon } from '../components.mjs';
+import { postCard, caseCard, icon, reelCard } from '../components.mjs';
+import { REELS } from '../data/reels.mjs';
 import { CASES, BUILDS } from '../data/work.mjs';
 
 const TOOLS = [
@@ -164,7 +165,17 @@ export default function home(posts) {
   </div>
 </section>
 
-<section class="section" aria-labelledby="li-h">
+${REELS.length ? `<section class="section section--tight" aria-labelledby="reels-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div><p class="kicker" data-reveal>Reels I made</p><h2 id="reels-h" data-split>Short films, <em>shot on a phone.</em></h2></div>
+      <p class="lede" data-reveal>Concept, shoot and edit, all mine, from my creator account @biswajeet_capture. Press play to watch them here.</p>
+    </div>
+    <div class="reels">${REELS.map(m => reelCard(m, r)).join('')}</div>
+  </div>
+</section>
+
+` : ''}<section class="section" aria-labelledby="li-h">
   <div class="wrap">
     <div class="section__head">
       <h2 id="li-h" data-split>I write about the work, <em>in public.</em></h2>

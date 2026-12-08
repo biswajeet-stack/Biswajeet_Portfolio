@@ -15,6 +15,7 @@
     { id: 'posts',   xp: 10, label: 'Visited the Posts page', href: 'linkedin.html' },
     { id: 'readpost', xp: 10, label: 'Opened a LinkedIn post', href: 'linkedin.html' },
     { id: 'exp',     xp: 15, label: 'Walked the experience timeline', href: 'experience.html' },
+    { id: 'reel',    xp: 10, label: 'Bonus: played one of my reels', href: 'index.html#reels-h', bonus: true },
     { id: 'perfect', xp: 20, label: 'Bonus: called all four A/B tests', href: 'index.html#ab-h', bonus: true },
     { id: 'contact', xp: 25, label: 'Reached out: email, copy or résumé', href: 'contact.html' }
   ];

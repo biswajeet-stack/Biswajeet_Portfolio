@@ -23,8 +23,10 @@ node build.mjs
 
 - `src/data/posts.json`: LinkedIn posts (text, date, category, metrics, images in `assets/img/li/`)
 - `src/data/work.mjs`: case studies, project tiles and web builds
+- `src/data/reels.mjs`: Instagram reels on the home page (link, title, stat, tags). Instagram's player loads only when a visitor presses Play
 - `src/pages/*.mjs`: page templates
 - `src/layout.mjs`: shared head, nav, footer and contact links (`SITE`)
 - `assets/css/site.css` and `assets/js/site.js`: styles and motion (GSAP, ScrollTrigger and Lenis from a CDN)
+- `assets/js/quest.js`: the "Your funnel" XP quest and the A/B test game
 
 The `BASE` environment variable (default `/Biswajeet_Portfolio/`) is the path the site is served from. Only the 404 page uses it, because GitHub serves that page at any depth.
