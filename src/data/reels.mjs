@@ -5,9 +5,9 @@
 // tags:  short labels for what you did, e.g. ['Script', 'Shoot', 'Edit'].
 // The reel must be public, or Instagram will show an "unavailable" card.
 export const REELS = [
-  { url: 'https://www.instagram.com/reel/DfOs5q4BlLj/', account: 'biswajeet_capture', title: 'Kamra: an ode to the room that stays with you', stat: '122', statLabel: 'likes', tags: ['Concept', 'Shoot', 'Edit'] },
-  { url: 'https://www.instagram.com/reel/DfmHjWbMPmB/', account: 'biswajeet_capture', title: 'Station diaries: the man I thought I would become', stat: '58', statLabel: 'likes', tags: ['Script', 'Shoot', 'Edit'] },
-  { url: 'https://www.instagram.com/reel/De58VawMuUC/', account: 'biswajeet_capture', title: 'Their whole world: a reel for pet parents', stat: '53', statLabel: 'likes', tags: ['Concept', 'Edit'] },
-  { url: 'https://www.instagram.com/reel/Dg9ZBrESxtA/', account: 'biswajeet_capture', title: '1,000 km. Bus or train? A motorcycle ride', stat: '35', statLabel: 'likes', tags: ['Concept', 'Shoot', 'Edit'] },
-  { url: 'https://www.instagram.com/reel/DgqFnhwOXx1/', account: 'biswajeet_capture', title: 'First love: from an FM radio on a keypad phone to Spotify', stat: '21', statLabel: 'likes', tags: ['Storytelling', 'Shoot', 'Edit'] },
+  { url: 'https://www.instagram.com/reel/DfOs5q4BlLj/', account: 'biswajeet_capture', title: 'Kamra: an ode to the room that stays with you', stat: '', statLabel: '', tags: ['Concept', 'Shoot', 'Edit'] },
+  { url: 'https://www.instagram.com/reel/DfmHjWbMPmB/', account: 'biswajeet_capture', title: 'Station diaries: the man I thought I would become', stat: '', statLabel: '', tags: ['Script', 'Shoot', 'Edit'] },
+  { url: 'https://www.instagram.com/reel/De58VawMuUC/', account: 'biswajeet_capture', title: 'Their whole world: a reel for pet parents', stat: '', statLabel: '', tags: ['Concept', 'Edit'] },
+  { url: 'https://www.instagram.com/reel/Dg9ZBrESxtA/', account: 'biswajeet_capture', title: '1,000 km. Bus or train? A motorcycle ride', stat: '', statLabel: '', tags: ['Concept', 'Shoot', 'Edit'] },
+  { url: 'https://www.instagram.com/reel/DgqFnhwOXx1/', account: 'biswajeet_capture', title: 'First love: from an FM radio on a keypad phone to Spotify', stat: '', statLabel: '', tags: ['Storytelling', 'Shoot', 'Edit'] },
 ];
