@@ -59,7 +59,7 @@ ${fig('assets/img/li/7406980680095744000-0.jpg', 'Power BI dashboard of educatio
         { id: 'results', label: 'Results', title: 'What it delivered.', html: `
 ${results([['500+', 'leads from Meta and Google', { count: 500, suf: '+' }], ['&lt;₹600', 'cost per lead'], ['₹30K+', 'revenue traced in the CRM', { count: 30, pre: '₹', suf: 'K+' }]])}
 <div class="chart" data-inview><h4>The ₹493 Meta test: cost per landing-page view</h4>
-${hbar('Women', 2.18, 2.6, '₹2.18', 'var(--cobalt)')}${hbar('Men', 2.47, 2.6, '₹2.47', '#FFCBA8')}${hbar('All', 2.36, 2.6, '₹2.36', 'var(--ink)')}
+${hbar('Women', 2.18, 2.6, '₹2.18', 'var(--cobalt)')}${hbar('Men', 2.47, 2.6, '₹2.47', 'var(--peach)')}${hbar('All', 2.36, 2.6, '₹2.36', 'var(--ink)')}
 <p class="muted" style="margin:14px 0 0;font-size:.92rem">48.7K impressions, 43.8K reach, 415 link clicks. The algorithm sent 68% of reach to men; women were the cheaper audience.</p></div>
 <div class="chart" data-inview><h4>Where the clicks went</h4>
 <div class="stack"><i style="--w:50.4%;background:var(--cobalt)">209 reached the page</i><i style="--w:49.6%;background:var(--signal)">206 dropped</i></div>
@@ -91,11 +91,11 @@ ${chips([['meta', 'Meta Ads'], ['googleads', 'Google Ads'], ['razorpay', 'Razorp
         { id: 'results', label: 'Results', title: '660K+ people reached, ₹0 spent.', html: `
 ${results([['460K+', 'reach, May to June', { count: 460, suf: 'K+' }], ['202K+', 'reach in July', { count: 202, suf: 'K+' }], ['+320%', 'external link taps, June']])}
 <div class="chart" data-inview><h4>May sprint, by channel</h4>
-${hbar('Instagram views', 316, 316, '316K+', '#F7B2D9')}${hbar('LinkedIn impressions', 108, 316, '108K+', '#A9D4FF')}${hbar('X impressions', 36, 316, '36K+', 'var(--ink)')}
+${hbar('Instagram views', 316, 316, '316K+', 'var(--pink)')}${hbar('LinkedIn impressions', 108, 316, '108K+', 'var(--sky)')}${hbar('X impressions', 36, 316, '36K+', 'var(--ink)')}
 <p class="muted" style="margin:14px 0 0;font-size:.92rem">1,691 new Instagram followers, LinkedIn impressions up 241% on the year, and website traffic up 54% with 2.3K+ sessions.</p></div>
 <div class="chart" data-inview><h4>June: who saw the 269.9K Instagram views</h4>
-<div class="stack"><i style="--w:72%;background:var(--cobalt)">72% non-followers</i><i style="--w:28%;background:rgba(255,255,255,.14);color:var(--text)">28%</i></div>
-<div class="legend"><span style="--c:var(--cobalt)">Reached through discovery</span><span style="--c:rgba(255,255,255,.3)">Existing followers</span></div></div>
+<div class="stack"><i style="--w:72%;background:var(--cobalt)">72% non-followers</i><i style="--w:28%;background:var(--line-2);color:var(--text)">28%</i></div>
+<div class="legend"><span style="--c:var(--cobalt)">Reached through discovery</span><span style="--c:var(--line-2)">Existing followers</span></div></div>
 <div class="chart" data-inview><h4>July: who visited the LinkedIn page</h4>
 ${hbar('Engineering', 21.5, 21.5, '21.5%')}${hbar('Business dev', 9.7, 21.5, '9.7%')}${hbar('Operations', 8.4, 21.5, '8.4%')}${hbar('Research', 4.6, 21.5, '4.6%')}${hbar('Sales', 4.4, 21.5, '4.4%')}
 <p class="muted" style="margin:14px 0 0;font-size:.92rem">90.9K LinkedIn impressions, 1,347 reactions, 111.8K Instagram views and 680 new followers in the month, all organic.</p></div>
@@ -116,10 +116,10 @@ ${chips([['instagram', 'Instagram'], ['linkedin', 'LinkedIn'], ['x', 'X'], ['goo
         { id: 'approach', label: 'What I built', title: 'One payment, six things happen.', html: `
 <div class="chart" data-inview style="padding:28px"><div class="flow" data-k="cs" style="grid-template-columns:1fr 1.1fr 1fr;gap:12px 40px">
   <div class="flow__node flow__node--in" style="grid-row:3">${icon(R, 'razorpay')}Customer pays on Razorpay</div>
-  <div class="flow__node flow__node--hub" style="grid-row:1 / 6"><span class="dot" style="width:26px;height:26px;border-radius:7px;background:#2563EB;color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800">P</span>Pabbly Connect<br><span class="muted" style="font-weight:500">checks the tier: ₹199 or ₹698</span></div>
+  <div class="flow__node flow__node--hub" style="grid-row:1 / 6"><span class="dot" style="width:26px;height:26px;border-radius:7px;background:var(--lav);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800">P</span>Pabbly Connect<br><span class="muted" style="font-weight:500">checks the tier: ₹199 or ₹698</span></div>
   <div class="flow__node flow__node--out">${icon(R, 'zoho')}Contact created in Zoho CRM</div>
   <div class="flow__node flow__node--out">${icon(R, 'microsoftexcel')}Logged in the master sheet</div>
-  <div class="flow__node flow__node--out"><span class="dot" style="width:16px;height:16px;border-radius:4px;background:#A8EBD0"></span>Hot lead to sales, round-robin</div>
+  <div class="flow__node flow__node--out"><span class="dot" style="width:16px;height:16px;border-radius:4px;background:var(--mint)"></span>Hot lead to sales, round-robin</div>
   <div class="flow__node flow__node--out">${icon(R, 'whatsapp')}WhatsApp + Gmail welcome</div>
   <div class="flow__node flow__node--out"><span class="dot" style="width:16px;height:16px;border-radius:4px;background:var(--signal)"></span>Premium: ebooks + Calendly link</div>
 </div></div>

@@ -111,7 +111,7 @@
     const c = el('canvas', 'confetti'); document.body.appendChild(c);
     const ctx = c.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1);
     c.width = innerWidth * dpr; c.height = innerHeight * dpr; ctx.scale(dpr, dpr);
-    const cols = ['#C7B8FF', '#F7B2D9', '#FFCBA8', '#A8EBD0', '#A9D4FF', '#FBE3A1'];
+    const cols = ['#7f9cba', '#c79a8b', '#cdb27a', '#93ad88', '#9dbac4', '#dfd3a3'];
     const ps = Array.from({ length: 140 }, () => ({
       x: innerWidth * (.2 + Math.random() * .6), y: innerHeight * .35,
       vx: (Math.random() - .5) * 11, vy: -Math.random() * 12 - 4,

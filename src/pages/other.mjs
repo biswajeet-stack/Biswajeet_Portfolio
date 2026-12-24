@@ -153,7 +153,7 @@ export function contact() {
     <div data-e="2">
       <div class="ways">
         <a class="way" href="${SITE.linkedin}" target="_blank" rel="noopener"><span class="ic">${icon(r, 'linkedin')}</span><div><b>LinkedIn</b><span>3,980 followers, 72 posts</span></div>${ext}</a>
-        <a class="way" href="${SITE.resume}" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFCBA8" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14h6M9 17h4"/></svg></span><div><b>Résumé</b><span>Two pages, PDF</span></div>${ext}</a>
+        <a class="way" href="${SITE.resume}" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#86621f" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14h6M9 17h4"/></svg></span><div><b>Résumé</b><span>Two pages, PDF</span></div>${ext}</a>
         <a class="way" href="${SITE.github}" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg></span><div><b>GitHub</b><span>The pages and tools I&rsquo;ve built</span></div>${ext}</a>
       </div>
       <dl class="facts" style="margin-top:28px">

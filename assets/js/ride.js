@@ -282,12 +282,15 @@ function start() {
   $('[data-start]').addEventListener('click', () => { begin(); go(0); });
   nextBtn.addEventListener('click', () => go(target()));
   routeBtns.forEach((b, i) => b.addEventListener('click', () => go(i)));
-  $('[data-launch]').addEventListener('click', e => { if (launchAt) return; launchAt = clock; e.target.disabled = true; e.target.textContent = 'Lift-off!'; });
+  let tMinus = 0; // seconds until the rocket leaves by itself
+  const pad = $('[data-launch]');
+  const launch = () => { tMinus = 0; if (launchAt) return; launchAt = clock; pad.disabled = true; pad.textContent = 'Lift-off!'; };
+  pad.addEventListener('click', launch);
   document.addEventListener('click', e => { if (e.target.closest('a[href^="mailto:"], a[href*="drive.google.com"]')) try { const k = 'bkp-funnel-v1', s = JSON.parse(localStorage.getItem(k)) || {}; s.done = s.done || []; if (!s.done.includes('contact')) { s.done.push('contact'); localStorage.setItem(k, JSON.stringify(s)); } } catch { /* storage is off */ } });
 
   const arrive = n => {
     if (n === here) return;
-    here = n; if (n >= 0) visited = n;
+    here = n; if (n >= 0) visited = n; if (n === 4 && !still && !launchAt) tMinus = 3;
     cards.forEach((c, i) => c.classList.toggle('is-on', i === n));
     routeBtns.forEach((b, i) => { if (i === n) { b.setAttribute('aria-current', 'true'); b.classList.add('is-seen'); } else b.removeAttribute('aria-current'); });
     label();
@@ -338,6 +341,11 @@ function start() {
     leads.forEach((m, i) => { m.rotation.y = clock * 1.3 + i; m.position.y = 1.3 + Math.sin(clock * 2 + i) * .12; });
     pin.position.y = 7.3 + Math.sin(clock * 1.6) * .35; pin.rotation.y = Math.sin(clock * .7) * .4;
     deer.forEach((n, i) => { n.rotation.z = -1.15 + Math.min(1, Math.max(0, Math.sin(clock * .5 + i * 2.1) * 2.2 + .7)) * 1.15; });
+    if (tMinus > 0) {
+      if (here !== 4) { tMinus = 0; pad.textContent = 'Launch the rocket'; }
+      else if ((tMinus -= dt) <= 0) launch();
+      else { const t = `Launching in ${Math.ceil(tMinus)}`; if (pad.textContent !== t) pad.textContent = t; }
+    }
     lift = 0;
     if (launchAt) {
       const t = clock - launchAt, fly = Math.max(0, t - 1.4); lift = fly * fly * 2.4;
