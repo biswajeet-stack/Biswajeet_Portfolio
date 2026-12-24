@@ -6,7 +6,13 @@ export const SITE = {
   github: 'https://github.com/biswajeet-stack',
   resume: 'https://drive.google.com/file/d/1vGUFgclKd_1VVwkWAkfeMkRaVPb0NyaU/view?usp=sharing',
   ga: 'G-B5ERB8DNP6',
+  clarity: 'zxx2tyoz01',
 };
+
+// Google Analytics and Microsoft Clarity, on every page.
+export const analytics = `<script async src="https://www.googletagmanager.com/gtag/js?id=${SITE.ga}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${SITE.ga}');</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${SITE.clarity}");</script>`;
 
 export const NAV = [
   ['index.html', 'Home'],
@@ -47,8 +53,7 @@ export function layout({ path, title, desc, body, active = '', navTone = 'light'
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Geist:wght@300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${r}assets/css/site.css?v={{V}}">
 <script>document.documentElement.classList.add('js')</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=${SITE.ga}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${SITE.ga}');</script>
+${analytics}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

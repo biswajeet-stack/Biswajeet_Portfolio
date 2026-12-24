@@ -6,7 +6,8 @@ Live: https://biswajeet-stack.github.io/Biswajeet_Portfolio/
 
 ## Pages
 
-- `index.html`: home, with the hero funnel, featured case studies, awards and recent posts
+- `index.html`: home, a 3D motorcycle ride through six career stops (`src/pages/ride.mjs`, `assets/js/ride.js`)
+- `story.html`: the same story as a scroll page, without 3D (`src/pages/story.mjs`)
 - `work.html`: every project, with filters
 - `case-studies/*.html`: four full case studies
 - `linkedin.html`: all LinkedIn posts, filterable by type
@@ -20,6 +21,8 @@ The HTML is generated. Edit the sources in `src/`, then rebuild:
 ```
 node build.mjs
 ```
+
+To see the site on your computer, double-click `preview.cmd` or run `node preview.mjs`. Opening the HTML file directly doesn't show the 3D world.
 
 - `src/data/posts.json`: LinkedIn posts (text, date, category, metrics, images in `assets/img/li/`)
 - `src/data/work.mjs`: case studies, project tiles and web builds

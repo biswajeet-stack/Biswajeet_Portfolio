@@ -11,12 +11,12 @@
     { id: 'work',    xp: 15, label: 'Browsed the Work page', href: 'work.html' },
     { id: 'case',    xp: 20, label: 'Opened a case study', href: 'case-studies/paid-lead-engine.html' },
     { id: 'filter',  xp: 10, label: 'Filtered the project grid', href: 'work.html#grid' },
-    { id: 'abtest',  xp: 15, label: 'Called an A/B test right', href: 'index.html#ab-h' },
+    { id: 'abtest',  xp: 15, label: 'Called an A/B test right', href: 'story.html#ab-h' },
     { id: 'posts',   xp: 10, label: 'Visited the Posts page', href: 'linkedin.html' },
     { id: 'readpost', xp: 10, label: 'Opened a LinkedIn post', href: 'linkedin.html' },
     { id: 'exp',     xp: 15, label: 'Walked the experience timeline', href: 'experience.html' },
-    { id: 'reel',    xp: 10, label: 'Bonus: played one of my reels', href: 'index.html#reels-h', bonus: true },
-    { id: 'perfect', xp: 20, label: 'Bonus: called all four A/B tests', href: 'index.html#ab-h', bonus: true },
+    { id: 'reel',    xp: 10, label: 'Bonus: played one of my reels', href: 'story.html#reels-h', bonus: true },
+    { id: 'perfect', xp: 20, label: 'Bonus: called all four A/B tests', href: 'story.html#ab-h', bonus: true },
     { id: 'contact', xp: 25, label: 'Reached out: email, copy or résumé', href: 'contact.html' }
   ];
   const STAGES = [

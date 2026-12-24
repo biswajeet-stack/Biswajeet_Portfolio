@@ -1,0 +1,95 @@
+/* Home page ride: the 3D world fills the window, and these panels sit on top of it. */
+:root { --ink: #27323f; --mute: #55626f; --panel: #fbfcfb; --blue: #44688f; --line: #cfd8dc; --pad: max(20px, env(safe-area-inset-left)); }
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #dfe6e8; color: var(--ink); font: 400 1.0625rem/1.5 "Hanken Grotesk", system-ui, sans-serif; }
+h1, h2, p { margin: 0; text-wrap: pretty; }
+h1, h2 { font-weight: 650; letter-spacing: -.025em; line-height: 1.08; text-wrap: balance; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-color: var(--blue); }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.btn { display: inline-block; padding: 12px 20px; border-radius: 10px; border: 1px solid var(--blue); background: var(--blue); color: #fff; font-weight: 600; line-height: 1.3; text-decoration: none; }
+.btn:hover { background: #38587a; }
+.btn:disabled { opacity: .6; cursor: default; }
+.btn--line { background: var(--panel); color: var(--ink); border-color: #a9b5bc; }
+.btn--line:hover { background: #eaeff0; }
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 18px; }
+.acts:empty { display: none; }
+#world { display: none; }
+.bar, .stick { display: none; }
+
+/* No 3D: a plain page */
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 28px; padding: 18px var(--pad); font-weight: 600; }
+.top a { text-decoration: none; padding: 6px 0; }
+.top a:hover { text-decoration: underline; }
+.top nav { display: flex; gap: 24px; }
+main { max-width: 680px; margin: auto; padding: 24px 20px; }
+h1 { font-size: clamp(2.4rem, 5.4vw, 4.6rem); }
+h2 { font-size: 1.65rem; }
+.intro > p { margin-top: 14px; font-size: 1.15rem; }
+.card { margin-top: 40px; }
+.card > p { margin-top: 8px; }
+.where { color: var(--mute); }
+h2 + p { margin-top: 10px; }
+
+/* 3D running */
+.is-3d, .is-3d body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+.is-3d #world { display: block; position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; outline: 0; }
+.is-3d .top { position: fixed; inset: 0 0 auto; z-index: 3; pointer-events: none; }
+.is-3d .top a { pointer-events: auto; }
+.is-3d .top .name, .is-3d .top nav { background: var(--panel); border-radius: 10px; padding: 4px 16px; }
+.is-3d .top .name { padding-block: 10px; }
+.is-3d main { position: static; padding: 0; max-width: none; }
+.is-3d .intro { position: fixed; z-index: 2; left: clamp(20px, 6vw, 90px); top: 50%; transform: translateY(-54%); width: min(470px, 100% - 40px); }
+.is-3d .how { font-size: 1rem; color: #43505c; }
+.is-3d .card { position: fixed; z-index: 2; left: var(--pad); bottom: 104px; width: min(420px, 100% - 40px); margin: 0; background: var(--panel); border-radius: 16px; padding: 22px 24px 24px; visibility: hidden; opacity: 0; transform: translateY(12px); transition: opacity .3s, transform .3s, visibility 0s .3s; }
+.is-3d .card.is-on { visibility: visible; opacity: 1; transform: none; transition: opacity .3s, transform .3s; }
+.is-3d.is-riding .bar { display: flex; }
+.bar { position: fixed; z-index: 2; inset: auto 0 0; align-items: center; justify-content: space-between; gap: 24px; padding: 14px var(--pad) max(14px, env(safe-area-inset-bottom)); background: var(--panel); }
+.leads { min-width: 11.5em; font-variant-numeric: tabular-nums; }
+.route { display: flex; flex: 1; max-width: 760px; }
+.route button { position: relative; flex: 1; padding: 6px 0; background: none; border: 0; font-size: .95rem; color: var(--mute); }
+.route button:not(:first-child)::before { content: ""; position: absolute; right: calc(50% + 9px); left: calc(-50% + 9px); top: 13px; height: 2px; background: var(--line); }
+.route i { display: block; width: 16px; height: 16px; margin: 0 auto 3px; border-radius: 50%; border: 2px solid #9aa9b1; background: var(--panel); }
+.route .is-seen i { background: #9db5cb; border-color: #9db5cb; }
+.route [aria-current] { color: var(--ink); font-weight: 600; }
+.route [aria-current] i { background: var(--blue); border-color: var(--blue); }
+.route button:hover { color: var(--ink); }
+.stick.is-on { display: block; position: fixed; z-index: 1; width: 112px; height: 112px; margin: -56px; border-radius: 50%; border: 2px solid rgba(39, 50, 63, .4); background: rgba(251, 252, 251, .35); pointer-events: none; }
+.stick i { position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px; border-radius: 50%; background: var(--ink); opacity: .75; }
+
+@media (max-width: 860px) {
+  .is-3d .intro { top: auto; bottom: max(28px, env(safe-area-inset-bottom)); transform: none; left: 20px; }
+  .is-3d .intro > p { font-size: 1.05rem; }
+  .is-3d .card { bottom: 118px; left: 12px; width: min(440px, 100% - 24px); padding: 16px 18px 18px; font-size: 1rem; line-height: 1.42; }
+  .is-3d h2 { font-size: 1.35rem; }
+  .card .acts { margin-top: 12px; }
+  .card .btn { padding: 10px 16px; }
+  .bar { flex-wrap: wrap; gap: 6px 12px; padding-top: 8px; padding-inline: 14px; }
+  .route { order: -1; flex-basis: 100%; max-width: none; }
+  .route button { min-height: 32px; }
+  .route span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .leads { min-width: 0; font-size: 1rem; }
+  .top { font-size: 1rem; }
+  .top nav { gap: 18px; }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .is-3d .card { bottom: 66px; max-height: calc(100% - 80px); overflow: auto; }
+  .bar { flex-wrap: nowrap; padding-block: 6px; }
+  .route { order: 0; flex-basis: auto; }
+  .is-3d h1 { font-size: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) { .is-3d .card, .is-3d .card.is-on { transition: none; transform: none; } }
+/* Wide screens: the opening text sits over the trees and road, so it gets a panel. */
+@media (min-width: 861px), (orientation: landscape) {
+  .is-3d .intro { background: var(--panel); border-radius: 20px; padding: 34px 36px 32px; left: clamp(20px, 4vw, 64px); width: min(440px, 44%); top: 50%; bottom: auto; transform: translateY(-50%); }
+  .is-3d h1 { font-size: clamp(2.4rem, 4vw, 3.6rem); }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .is-3d .intro { padding: 16px 20px; top: calc(50% + 28px); }
+  .is-3d h1 { font-size: 1.7rem; }
+  .is-3d .intro > p { margin-top: 8px; font-size: .98rem; line-height: 1.4; }
+  .is-3d .how { display: none; }
+  .is-3d .intro .acts { margin-top: 12px; }
+  .is-3d .intro .btn { padding: 9px 13px; font-size: .95rem; }
+}
